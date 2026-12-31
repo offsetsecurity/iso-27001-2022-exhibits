@@ -13,59 +13,141 @@
 <main>
 <h1>Exhibit 7: Interested parties register</h1>
 <p class="for">Who cares about your security, and what they need from you. <span class="tag">Covers Clause 4.2</span></p>
-<div class="dl"><a href="downloads/Exhibit-07-Interested-parties-register.docx" download>Download for Word</a><a href="downloads/Exhibit-07-Interested-parties-register.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-07-Interested-parties-register.docx" download>Download blank Word file</a><a href="downloads/Exhibit-07-Interested-parties-register.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
-<p><strong>Document ref: ISMS-009 | Version 1.0</strong></p>
+<p><strong>Document ref: ISMS-009 | Version 1.0</strong><br>
+Owner: ISMS Lead Implementer</p>
+<p><em>Ten parties are shown here.</em></p>
 <table class="wide">
 <thead>
 <tr>
 <th>Interested party</th>
-<th>Requirement</th>
-<th><strong>How we know</strong></th>
-<th>What it obliges us to do</th>
-<th><strong>What it produced</strong></th>
-<th>In scope?</th>
+<th>What they need</th>
+<th>How we know</th>
+<th>What we do about it</th>
+<th>What came out of it</th>
+<th>Handled by the ISMS?</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Interested party">[Regulator]</td>
-<td data-label="Requirement">Stated expectation</td>
-<td data-label="How we know">Circular / direction reference and date</td>
-<td data-label="What it obliges us to do">The control or process it forces</td>
-<td data-label="What it produced"><strong>Risk or control reference</strong></td>
-<td data-label="In scope?">Yes</td>
+<td data-label="Interested party">Partner bank</td>
+<td data-label="What they need">To hear about any incident that affects their data, within the time in the contract</td>
+<td data-label="How we know">Security questionnaire, section 4, and contract schedule 2</td>
+<td data-label="What we do about it">Find incidents quickly, and have one person who tells the bank</td>
+<td data-label="What came out of it">The incident procedure. <strong>RSK-03, RSK-25. A.5.24, A.5.26</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
 </tr>
 <tr>
-<td data-label="Interested party">[Partner or customer]</td>
-<td data-label="Requirement">Notification within a contractual window</td>
-<td data-label="How we know"><strong>Questionnaire section, or draft contract schedule</strong></td>
-<td data-label="What it obliges us to do">Build detection and a process capable of meeting it</td>
-<td data-label="What it produced"><strong>Risk or control reference</strong></td>
-<td data-label="In scope?">Yes</td>
+<td data-label="Interested party">Partner bank</td>
+<td data-label="What they need">The right to audit DFS, or an independent report they accept</td>
+<td data-label="How we know">Questionnaire, section 9</td>
+<td data-label="What we do about it">Give them the certificate, and let them audit us if they ask</td>
+<td data-label="What came out of it"><strong>Objective 1. A.5.35</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
 </tr>
 <tr>
-<td data-label="Interested party">[Supplier]</td>
-<td data-label="Requirement">Constraint they impose on you</td>
-<td data-label="How we know">Master services agreement, clause reference</td>
-<td data-label="What it obliges us to do">What it prevents you doing</td>
-<td data-label="What it produced"><strong>Risk or control reference</strong></td>
-<td data-label="In scope?">Yes</td>
+<td data-label="Interested party">Partner bank</td>
+<td data-label="What they need">Customer data stays in India</td>
+<td data-label="How we know">Questionnaire, section 6</td>
+<td data-label="What we do about it">Check where our systems and every vendor keep the data, and keep the proof</td>
+<td data-label="What came out of it">A hosting check for every supplier, and approval before anyone uses a new cloud service. <strong>RSK-19. A.5.23</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
 </tr>
 <tr>
-<td data-label="Interested party"><strong>Employees subject to a new control</strong></td>
-<td data-label="Requirement">To be told what is monitored, and why, before it is deployed</td>
-<td data-label="How we know"><strong>Consultation record, date</strong></td>
-<td data-label="What it obliges us to do">Disclosure before deployment, not after</td>
-<td data-label="What it produced"><strong>The consultation record itself</strong></td>
-<td data-label="In scope?">Yes</td>
+<td data-label="Interested party">Partner bank</td>
+<td data-label="What they need">Any subcontractor who can see the data follows the same security rules</td>
+<td data-label="How we know">Questionnaire, section 9</td>
+<td data-label="What we do about it">Put the bank's rules into our own supplier contracts</td>
+<td data-label="What came out of it">New security terms. <strong>RSK-01, RSK-11, RSK-20. A.5.20</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">RBI</td>
+<td data-label="What they need">One senior person is responsible for information security</td>
+<td data-label="How we know">RBI's directions on technology and cyber security for NBFCs, 2026</td>
+<td data-label="What we do about it">The Board names the CISO, and the CISO reports to the Board</td>
+<td data-label="What came out of it">The roles document. <strong>A.5.2</strong></td>
+<td data-label="Handled by the ISMS?">Partly. The Board owns this</td>
+</tr>
+<tr>
+<td data-label="Interested party">RBI</td>
+<td data-label="What they need">To hear about a cyber incident within six hours</td>
+<td data-label="How we know">The same directions, paragraph 141</td>
+<td data-label="What we do about it">Report on RBI's online portal</td>
+<td data-label="What came out of it">The incident procedure. <strong>RSK-25. A.5.24, A.5.26</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party" class="code">CERT-In</td>
+<td data-label="What they need">To hear about a cyber incident within six hours, and logs kept for 180 days in India</td>
+<td data-label="How we know">CERT-In directions, 28 April 2022</td>
+<td data-label="What we do about it">Collect all logs in one place in India, and keep them for at least 180 days</td>
+<td data-label="What came out of it">Central logging. <strong>RSK-03, RSK-25. A.8.15, A.5.24. Objective 4</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Customers</td>
+<td data-label="What they need">Their personal, identity and financial information is safe, also when another company holds it</td>
+<td data-label="How we know">Digital Personal Data Protection Act, 2023, and the customer agreement</td>
+<td data-label="What we do about it">Protect it, delete it when it is no longer needed, and tell them if there is a breach</td>
+<td data-label="What came out of it">Data handling rules and supplier terms. <strong>RSK-01, RSK-05, RSK-24. A.5.34, A.8.10</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Employees</td>
+<td data-label="What they need">Their personal information is safe, and they know what is monitored and why</td>
+<td data-label="How we know">Meeting with the Head of HR, April</td>
+<td data-label="What we do about it">Tell all staff about any monitoring <strong>before</strong> it starts</td>
+<td data-label="What came out of it">A monitoring notice sent to everyone, and the record that it was sent. <strong>A.5.34, A.8.16</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Loan system vendor</td>
+<td data-label="What they need">We keep their documents confidential</td>
+<td data-label="How we know">Vendor contract, clause 11</td>
+<td data-label="What we do about it">Ask for permission before we show any of their documents to the bank</td>
+<td data-label="What came out of it">Written permission from the vendor, filed by Legal. <strong>A.5.20</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Certification body</td>
+<td data-label="What they need">Proof that the ISMS really works</td>
+<td data-label="How we know">The audit plan</td>
+<td data-label="What we do about it">Keep proof from the first day</td>
+<td data-label="What came out of it">The evidence register. <strong>RSK-21. A.5.33</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">The Board and the CEO</td>
+<td data-label="What they need">The certificate on time, and early news about any serious risk</td>
+<td data-label="How we know">The ISMS mandate, 30 March</td>
+<td data-label="What we do about it">Report to the Steering Committee every month</td>
+<td data-label="What came out of it"><strong>Objective 1. Clause 9.3</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Collection agencies (5)</td>
+<td data-label="What they need">The account details they need to recover loans</td>
+<td data-label="How we know">Agency agreements</td>
+<td data-label="What we do about it">Give them only the data they need, after the formal handover</td>
+<td data-label="What came out of it">Security terms for all five. <strong>RSK-20. A.5.19, A.5.20</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
+</tr>
+<tr>
+<td data-label="Interested party">Selling agents (DSAs, about 60)</td>
+<td data-label="What they need">Access to customer application data</td>
+<td data-label="How we know">Agency agreements. <strong>All sixty were read, and none mentions security</strong></td>
+<td data-label="What we do about it">One page of security rules that each agent signs</td>
+<td data-label="What came out of it">The new page for all sixty agents. <strong>RSK-24. A.5.19, A.5.20</strong></td>
+<td data-label="Handled by the ISMS?">Yes</td>
 </tr>
 </tbody>
 </table>
 <p><strong>Every requirement must lead to a risk, a control, an objective or a contract clause.</strong></p>
 <p><strong>"How we know" may never say "assumed".</strong> Point to a document, a contract or a dated conversation.</p>
-<p><strong>Tell people before you start monitoring them</strong>, and keep the record.</p>
+<p><strong>Review:</strong> every year, and when something important changes.</p>
 </article>
 <nav class="pn"><a href="exhibit-6-external-and-internal-issues.html">← Exhibit 6: External and internal issues</a><a href="exhibit-8-compliance-obligations-register.html">Exhibit 8: Compliance obligations register →</a></nav>
 </main>

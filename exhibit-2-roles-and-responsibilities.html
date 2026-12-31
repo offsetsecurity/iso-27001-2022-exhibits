@@ -13,10 +13,12 @@
 <main>
 <h1>Exhibit 2: Roles and responsibilities</h1>
 <p class="for">Says who does what, and what the ISMS lead may not do. <span class="tag">Covers Clause 5.3 and A.5.2</span></p>
-<div class="dl"><a href="downloads/Exhibit-02-Roles-and-responsibilities.docx" download>Download for Word</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-02-Roles-and-responsibilities.docx" download>Download blank Word file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
-<p><strong>Document ref: ISMS-002 | Version 1.0</strong></p>
+<p><strong>Document ref: ISMS-002 | Version 1.0</strong><br>
+Approved by: Chief Executive Officer</p>
+<p><strong>Who runs the ISMS</strong></p>
 <table class="wide">
 <thead>
 <tr>
@@ -28,56 +30,81 @@
 </thead>
 <tbody>
 <tr>
-<td data-label="Role">CISO / statutory security officer</td>
-<td data-label="Held by">[Title]</td>
-<td data-label="Responsible for">Regulatory accountability. Board reporting. Approves the risk treatment plan</td>
+<td data-label="Role">CISO</td>
+<td data-label="Held by">Chief Technology Officer, named by the Board</td>
+<td data-label="Responsible for">Answers to the Board and RBI for information security. Approves the risk treatment plan</td>
 <td data-label="Accountable to">Board</td>
 </tr>
 <tr>
 <td data-label="Role">ISMS Lead Implementer</td>
-<td data-label="Held by">[Name]</td>
-<td data-label="Responsible for">Day-to-day operation of the ISMS. Risk assessment, SoA, audit programme, audit readiness. <strong>Cannot accept risk and cannot audit the ISMS</strong></td>
+<td data-label="Held by">Jonita D'Souza, Security Analyst</td>
+<td data-label="Responsible for">Runs the ISMS day to day: the risk assessment, the Statement of Applicability, the audit programme and getting ready for audits. <strong>Cannot accept a risk, and cannot audit the ISMS</strong></td>
 <td data-label="Accountable to">Steering Committee</td>
 </tr>
 <tr>
 <td data-label="Role">Risk Owner</td>
-<td data-label="Held by">Named per risk in the register</td>
-<td data-label="Responsible for">Deciding treatment. Signing acceptance where a risk is accepted</td>
-<td data-label="Accountable to">CISO for decisions</td>
+<td data-label="Held by">Named for each risk in the risk register</td>
+<td data-label="Responsible for">Decides what to do about the risk. Signs if the risk is accepted</td>
+<td data-label="Accountable to">CISO</td>
 </tr>
 <tr>
 <td data-label="Role">Asset Owner</td>
-<td data-label="Held by">Named per asset in the inventory</td>
-<td data-label="Responsible for">Classification, access decisions, review of access to their assets</td>
+<td data-label="Held by">Named for each asset in the inventory</td>
+<td data-label="Responsible for">Decides how sensitive it is and who gets access, and reviews that access</td>
 <td data-label="Accountable to">ISMS Lead Implementer</td>
 </tr>
 <tr>
 <td data-label="Role">Internal auditor</td>
-<td data-label="Held by">Named per audit in <a href="exhibit-33-internal-audit-programme.html">ISMS-040, Exhibit 33: Internal audit programme</a></td>
-<td data-label="Responsible for">Auditing areas they did not design, implement or operate</td>
+<td data-label="Held by">An outside auditor who knows ISO 27001 and has never worked on our ISMS</td>
+<td data-label="Responsible for">Audits the whole ISMS once a year</td>
 <td data-label="Accountable to">Steering Committee</td>
 </tr>
 <tr>
 <td data-label="Role">Steering Committee</td>
-<td data-label="Held by">[Members]</td>
-<td data-label="Responsible for">Direction, resources, escalation</td>
+<td data-label="Held by">CEO (chair), CTO, Head of Compliance, Head of Internal Audit, Head of HR</td>
+<td data-label="Responsible for">Direction, money and people, escalations, and the management review</td>
 <td data-label="Accountable to">CEO</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Where one person holds the legal title and another does the work, record the delegation</strong>, and that it was approved.</p>
+<p><strong>Who does the daily security work</strong></p>
+<table>
+<thead>
+<tr>
+<th>Work</th>
+<th>Done by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Work">User accounts, logs, backups, updates and laptop protection</td>
+<td data-label="Done by">IT Manager</td>
+</tr>
+<tr>
+<td data-label="Work">Secure development and testing of the app</td>
+<td data-label="Done by">Head of Digital Lending</td>
+</tr>
+<tr>
+<td data-label="Work">Background checks, training, and telling IT when somebody leaves</td>
+<td data-label="Done by">Head of HR</td>
+</tr>
+<tr>
+<td data-label="Work">Server room, visitors and the building</td>
+<td data-label="Done by">Head of Administration</td>
+</tr>
+<tr>
+<td data-label="Work">Security terms in contracts</td>
+<td data-label="Done by">Head of Legal</td>
+</tr>
+<tr>
+<td data-label="Work">Watching for changes in the law, and reporting incidents to RBI and CERT-In</td>
+<td data-label="Done by">Head of Compliance</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The CTO holds the CISO title, and Jonita does the daily work.</strong> The CEO approved this on 30 March, in the ISMS mandate.</p>
 <p><strong>The ISMS Lead Implementer cannot accept risk.</strong> The risks belong to the people who own the systems.</p>
 <p><strong>The ISMS Lead Implementer cannot audit the ISMS.</strong> Nobody can be impartial about their own work.</p>
-<p><strong>The auditor must be independent and must also understand an ISMS.</strong> A colleague from another department is fine if they meet both.</p>
-<p><strong>If one person built the whole ISMS, choose one of these at the start of the year:</strong></p>
-<ul>
-<li>
-<p>train somebody in Internal Audit or Compliance</p>
-</li>
-<li>
-<p>or pay an outside auditor for a few days</p>
-</li>
-</ul>
 </article>
 <nav class="pn"><a href="exhibit-1-isms-mandate.html">← Exhibit 1: ISMS mandate</a><a href="exhibit-3-information-security-policy.html">Exhibit 3: Information security policy →</a></nav>
 </main>

@@ -13,8 +13,8 @@
 <main>
 <h1>Exhibit 6: External and internal issues</h1>
 <p class="for">The things inside and outside the company that affect the ISMS. <span class="tag">Covers Clause 4.1</span></p>
-<div class="dl"><a href="downloads/Exhibit-06-External-and-internal-issues.docx" download>Download for Word</a><a href="downloads/Exhibit-06-External-and-internal-issues.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-06-External-and-internal-issues.docx" download>Download blank Word file</a><a href="downloads/Exhibit-06-External-and-internal-issues.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-008 | Version 1.0</strong><br>
 Owner: ISMS Lead Implementer</p>
@@ -23,40 +23,45 @@ Owner: ISMS Lead Implementer</p>
 <thead>
 <tr>
 <th>Issue</th>
-<th>What it obliges us to do</th>
-<th>What it produced</th>
+<th>What this means for us</th>
+<th>What came out of it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Issue">[Regulator] expectations on governance, accountability, incident handling and outsourcing</td>
-<td data-label="What it obliges us to do">The specific directions, named</td>
-<td data-label="What it produced">A baseline met regardless of certification. <strong>Risk / control reference</strong></td>
+<td data-label="Issue"><strong>RBI's rules.</strong> DFS is a Middle Layer NBFC, so RBI has rules for how we run IT, who is responsible, and how we report incidents</td>
+<td data-label="What this means for us">One senior person must be responsible for security, and we must report cyber incidents to RBI within six hours</td>
+<td data-label="What came out of it">The CTO is the CISO. The incident procedure includes telling RBI. <strong>RSK-25. A.5.2, A.5.24</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">[Customer or partner] contractual security requirements</td>
-<td data-label="What it obliges us to do">The clauses, quoted</td>
-<td data-label="What it produced">Sets the deadline and constrains the scope. <strong>Risk / control reference</strong></td>
+<td data-label="Issue"><strong>Data protection law.</strong> The Digital Personal Data Protection Act, 2023 applies to our customers' information. DFS is the Data Fiduciary, and the companies that handle the data for us are its Data Processors</td>
+<td data-label="What this means for us">We must protect the data and have a contract with every processor. If there is a breach, we must tell the Data Protection Board and the customers. We must delete the data when it is no longer needed</td>
+<td data-label="What came out of it">Security terms for every supplier that holds customer data. A date for deleting each kind of data. <strong>RSK-01, RSK-11, RSK-24. A.5.20, A.5.34, A.8.10</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">[Data protection law], which makes us [role] and our providers [role]</td>
-<td data-label="What it obliges us to do"><strong>The obligations arising, named.</strong> What must be in a contract with a processor, what must be notified, and within what period</td>
-<td data-label="What it produced">Classification, retention, and the supplier clauses. <strong>Risk / control reference</strong></td>
+<td data-label="Issue"><strong>The partner bank.</strong> It wants DFS certified in nine months, for the systems we use to deliver the service</td>
+<td data-label="What this means for us">The scope must include the loan system and everyone who can see the loan records</td>
+<td data-label="What came out of it">The approved scope. <strong>Objective 1</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Threat activity actually seen in this sector</td>
-<td data-label="What it obliges us to do">The attack types, from a named source</td>
-<td data-label="What it produced">Specific risks in the register. <strong>Risk reference</strong></td>
+<td data-label="Issue"><strong>Attacks on digital lenders.</strong> Attackers try stolen passwords on customer apps, trick staff, and send fake loan applications</td>
+<td data-label="What this means for us">The app login and the staff are the first targets, so we protect them first</td>
+<td data-label="What came out of it">Multi-factor login, and training on fake emails. <strong>RSK-02, RSK-05. A.8.5, A.6.3</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Availability expectations of customer-facing services</td>
-<td data-label="What it obliges us to do">The tolerance, stated</td>
-<td data-label="What it produced">Availability as a security objective. <strong>Objective reference</strong></td>
+<td data-label="Issue"><strong>Vendors run our main systems.</strong> Other companies run the loan records, the eKYC service and the hosting</td>
+<td data-label="What this means for us">We cannot control these systems directly, so the contract has to protect us</td>
+<td data-label="What came out of it">The supplier register, and security terms in each contract. <strong>RSK-01, RSK-11, RSK-15. A.5.19, A.5.20, A.5.23</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Climate change, which the 2024 amendment to Clause 4.1 asks you to consider</td>
-<td data-label="What it obliges us to do"><strong>Say whether it is relevant, and why.</strong> "Not relevant" is a valid answer if you can explain it</td>
-<td data-label="What it produced">If relevant, a continuity or supplier risk. If not, the recorded decision. <strong>Risk reference, or n/a with a reason</strong></td>
+<td data-label="Issue"><strong>Agents hold our customer data.</strong> About sixty selling agents (DSAs) and five collection agencies keep it outside our systems</td>
+<td data-label="What this means for us">Our security tools cannot reach this data, so their agreements have to protect it</td>
+<td data-label="What came out of it">New security terms for every agent and agency. <strong>RSK-20, RSK-24. A.5.19, A.5.20</strong></td>
+</tr>
+<tr>
+<td data-label="Issue"><strong>Climate change.</strong> We decided that it is relevant. Heavy rain, flooding or extreme heat could cut the power or stop people reaching the office</td>
+<td data-label="What this means for us">The effect is low today, but the service must keep running</td>
+<td data-label="What came out of it">Included in the continuity plan. <strong>RSK-06, RSK-18. A.5.29, A.7.5</strong></td>
 </tr>
 </tbody>
 </table>
@@ -65,45 +70,45 @@ Owner: ISMS Lead Implementer</p>
 <thead>
 <tr>
 <th>Issue</th>
-<th>Effect on the ISMS</th>
-<th>What it produced</th>
+<th>What this means for us</th>
+<th>What came out of it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Issue">Size and shape of the security function</td>
-<td data-label="Effect on the ISMS"><strong>Every control must be operable by people who have other jobs</strong></td>
-<td data-label="What it produced">The controls not attempted, and why</td>
+<td data-label="Issue"><strong>Security team.</strong> There is one Security Analyst, and she runs the ISMS on top of her normal job</td>
+<td data-label="What this means for us">Each control must be run by the team that owns the work, not by her</td>
+<td data-label="What came out of it">An owner for every control and every risk. <strong>A.5.2</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Time assigned to the ISMS lead</td>
-<td data-label="Effect on the ISMS">Caps what can be attempted. Makes scope a resourcing decision</td>
-<td data-label="What it produced">The scope boundary</td>
+<td data-label="Issue"><strong>Money.</strong> The audit fees are approved. The cost of tools and fixes is not known yet</td>
+<td data-label="What this means for us">Some fixes have to wait for a budget decision</td>
+<td data-label="What came out of it">A decision date for every fix that needs money. <strong>RSK-24, RSK-27</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Systems operated by vendors that cannot be audited at will</td>
-<td data-label="Effect on the ISMS">Forces reliance on contractual assurance</td>
-<td data-label="What it produced">Supplier risks and the assurance approach</td>
+<td data-label="Issue"><strong>Technology.</strong> Other companies host or manage many of our important systems</td>
+<td data-label="What this means for us">For each control, we must know which part is ours and which part is the vendor's</td>
+<td data-label="What came out of it">The split is written in the Statement of Applicability. <strong>A.5.23</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Infrastructure not owned by the organisation</td>
-<td data-label="Effect on the ISMS">Introduces a shared responsibility boundary</td>
-<td data-label="What it produced">The cloud controls and their split</td>
+<td data-label="Issue"><strong>Culture.</strong> Nobody outside IT has ever been asked to think about security</td>
+<td data-label="What this means for us">People will not follow rules that nobody has explained to them</td>
+<td data-label="What came out of it">Training for everyone in scope. <strong>RSK-22. A.6.3. Objective 3</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Existing documentation nobody reads</td>
-<td data-label="Effect on the ISMS">Present and worthless. Rewriting is cheaper than reconciling</td>
-<td data-label="What it produced">The decision to rewrite</td>
+<td data-label="Issue"><strong>Keeping proof.</strong> People approve things verbally, and logs are kept for only thirty days</td>
+<td data-label="What this means for us">We cannot prove what we do, and we cannot look into an old incident</td>
+<td data-label="What came out of it">Approvals in writing, and central logs kept for at least 180 days. <strong>RSK-03, RSK-21. A.5.33, A.8.15. Objective 4</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Absence of any security history</td>
-<td data-label="Effect on the ISMS">Everything is new, to people who did not ask for it</td>
-<td data-label="What it produced">The awareness programme</td>
+<td data-label="Issue"><strong>Internal audit.</strong> Five people audit finance and lending. None of them has audited a management system</td>
+<td data-label="What this means for us">Nobody inside DFS can audit the ISMS today</td>
+<td data-label="What came out of it">An action with an owner and a date: train one of them, or pay an outside auditor. <strong>Clauses 7.2 and 9.2</strong></td>
 </tr>
 <tr>
-<td data-label="Issue">Where the deadline came from</td>
-<td data-label="Effect on the ISMS">If it was set commercially rather than estimated, say so</td>
-<td data-label="What it produced">The resourcing escalation</td>
+<td data-label="Issue"><strong>Time.</strong> We need the certificate in nine months</td>
+<td data-label="What this means for us">The most serious risks must be fixed first</td>
+<td data-label="What came out of it">The order of work in the risk treatment plan. <strong>Objective 1</strong></td>
 </tr>
 </tbody>
 </table>

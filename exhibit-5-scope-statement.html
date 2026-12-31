@@ -13,138 +13,189 @@
 <main>
 <h1>Exhibit 5: Scope statement</h1>
 <p class="for">What the ISMS covers, what it leaves out, and why. <span class="tag">Covers Clause 4.3</span></p>
-<div class="dl"><a href="downloads/Exhibit-05-Scope-statement.docx" download>Download for Word</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-05-Scope-statement.docx" download>Download blank Word file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-003 | Version 1.0 | APPROVED</strong><br>
 Approved by: CEO, on the recommendation of the ISMS Steering Committee</p>
 <p><strong>Scope</strong></p>
-<p>The information security management system covers [the service], and the processing of [the information class] arising from it, at [location].</p>
-<p><strong>The inclusion rule applied</strong></p>
-<p>A thing is in scope if <strong>either</strong> test is true:</p>
+<p>The information security management system covers the design, development, operation, support and servicing of the DFS digital lending platform, and the processing of customer information arising from loans originated through it, at the Pune head office.</p>
+<p><strong>The rule we used</strong></p>
+<p>A function is in scope if <strong>either</strong> of these is true:</p>
 <ol>
-<li>it holds, processes or transmits information within the scope statement; <strong>or</strong></li>
-<li>an in-scope control depends on it functioning</li>
+<li>its people can see, change or share the data; <strong>or</strong></li>
+<li>the ISMS relies on something that function does</li>
 </ol>
 <p><strong>Included</strong></p>
 <table class="pairs">
 <tbody>
 <tr>
 <td data-label="">Locations</td>
-<td data-label=""><strong>Name what is in, not what is out.</strong> Where most of a site is in scope, name the site and list separately any area whose physical controls differ. Where only part of a site is in scope, name the zones. <strong>Zoning a building you have mostly included is harder to operate than it looks</strong></td>
+<td data-label=""><strong>The Pune head office, all floors.</strong> Two areas have tighter access: the second floor secure zone, which has the server room, and the first floor east wing, where the call centre sits</td>
 </tr>
 <tr>
 <td data-label="">Functions</td>
-<td data-label="">Named, with headcount per function</td>
+<td data-label="">Digital Lending, including developers, testers and DevOps (38), IT (26), Loan Operations — digital cases (27), Finance and Accounts (22), Customer Service — digital cases (19), HR and Administration (16), Collections call centre — digital accounts (14), Credit and Underwriting — referred digital cases (6), Internal Audit (5), Risk and Compliance — ISMS work (4), Legal (4), Executive Office (2), Information Security (1)</td>
 </tr>
 <tr>
 <td data-label="">Systems</td>
-<td data-label="">Named, <strong>including every interface to an out-of-scope or third-party system.</strong> If you build your own software, also name the code repository, the build and release tools, and the test environment</td>
+<td data-label="">The digital lending platform on AWS; its code repository, build and release tools, and test environment; Active Directory; Microsoft 365; the call centre dialer; CRM records of digital-loan customers; and our connections to the loan system, the eKYC provider, the credit bureau and the payment gateway</td>
 </tr>
 <tr>
 <td data-label="">People in scope</td>
-<td data-label="">[N]</td>
+<td data-label=""><strong>184 of 417</strong></td>
 </tr>
 </tbody>
 </table>
-<p><strong>Excluded, with justification</strong></p>
+<p><strong>Excluded, with the reason</strong></p>
 <table class="wide">
 <thead>
 <tr>
 <th>Excluded</th>
-<th>Justification</th>
-<th><strong>Supplier action raised</strong></th>
+<th>Why</th>
+<th>Supplier action raised</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Excluded">[Function or location]</td>
-<td data-label="Justification">Why the exclusion holds. <strong>State the access position, not the intention</strong> — <em>"has no access to in-scope systems or records"</em>, not <em>"does not need access"</em></td>
-<td data-label="Supplier action raised">Reference and date, or <strong>n/a</strong> with a reason</td>
+<td data-label="Excluded">The seven branch offices</td>
+<td data-label="Why">Branch loans are a separate journey. Branch staff <strong>have no access</strong> to the platform or to the records of digital-loan customers</td>
+<td data-label="Supplier action raised">n/a. They are DFS staff, not a supplier</td>
+</tr>
+<tr>
+<td data-label="Excluded">Sales and Distribution</td>
+<td data-label="Why">Sales uses the CRM, but its permissions stop it from seeing digital-loan customers</td>
+<td data-label="Supplier action raised">n/a. A DFS team</td>
+</tr>
+<tr>
+<td data-label="Excluded">Selling agents (DSAs, about 60)</td>
+<td data-label="Why">Separate companies. They receive customer contact and identity data when a loan starts</td>
+<td data-label="Supplier action raised"><strong>Yes, the same day.</strong> Added to the supplier register. RSK-24</td>
+</tr>
+<tr>
+<td data-label="Excluded">Field collections</td>
+<td data-label="Why">A DFS team. It sees an account only after the formal handover</td>
+<td data-label="Supplier action raised">n/a. The handover is controlled below</td>
+</tr>
+<tr>
+<td data-label="Excluded">Collection agencies (5)</td>
+<td data-label="Why">Separate companies. They receive an account only after the formal handover</td>
+<td data-label="Supplier action raised"><strong>Yes, the same day.</strong> Added to the supplier register. RSK-20</td>
+</tr>
+<tr>
+<td data-label="Excluded">The loan system vendor, the eKYC provider, the credit bureau, the payment gateway and AWS</td>
+<td data-label="Why">We do not run these companies. Our data, our connection to them and our contract with them are in scope</td>
+<td data-label="Supplier action raised"><strong>Yes, the same day.</strong> All five added to the supplier register</td>
 </tr>
 </tbody>
 </table>
-<p><strong>If something you exclude still receives your data, treat it as a supplier</strong>, and raise the action on the same day.</p>
-<p><strong>Supporting processes within scope</strong></p>
-<p>Work done by other departments that the ISMS depends on.</p>
+<p><strong>Work done by other departments that the ISMS depends on</strong></p>
 <table class="wide">
 <thead>
 <tr>
-<th>Process</th>
-<th>Performed by</th>
+<th>Work</th>
+<th>Done by</th>
 <th>Why it is in scope</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Process">Screening, onboarding and exit for in-scope personnel</td>
-<td data-label="Performed by">HR</td>
-<td data-label="Why it is in scope">A.6.1, A.6.2, A.6.5. Access revocation cannot work unless HR notifies IT of leavers</td>
+<td data-label="Work">Background checks, joining and leaving</td>
+<td data-label="Done by">HR</td>
+<td data-label="Why it is in scope">A.6.1, A.6.2, A.6.5. IT cannot remove access if HR does not say that somebody left</td>
 </tr>
 <tr>
-<td data-label="Process">Security awareness for in-scope personnel</td>
-<td data-label="Performed by">HR with the ISMS function</td>
+<td data-label="Work">Security training</td>
+<td data-label="Done by">HR, with the ISMS Lead</td>
 <td class="code" data-label="Why it is in scope">A.6.3</td>
 </tr>
 <tr>
-<td data-label="Process">Disciplinary process</td>
-<td data-label="Performed by">HR</td>
+<td data-label="Work">Disciplinary process</td>
+<td data-label="Done by">HR</td>
 <td class="code" data-label="Why it is in scope">A.6.4</td>
 </tr>
 <tr>
-<td data-label="Process">Physical access control to in-scope zones</td>
-<td data-label="Performed by">Facilities</td>
-<td data-label="Why it is in scope">The A.7 controls apply to whoever operates them</td>
+<td data-label="Work">Access to the building and the server room</td>
+<td data-label="Done by">Administration</td>
+<td data-label="Why it is in scope">The A.7 controls</td>
 </tr>
 <tr>
-<td data-label="Process">Contracting and security terms for in-scope suppliers</td>
-<td data-label="Performed by">Legal and Procurement</td>
-<td data-label="Why it is in scope">A.5.19, A.5.20. Supplier obligations are created in contracts</td>
+<td data-label="Work">Security terms in supplier contracts</td>
+<td data-label="Done by">Legal and Procurement</td>
+<td data-label="Why it is in scope">A.5.19, A.5.20</td>
 </tr>
 <tr>
-<td data-label="Process">Internal audit of the ISMS</td>
-<td data-label="Performed by">Internal Audit or an independent resource</td>
-<td data-label="Why it is in scope">Clause 9.2, whichever department performs it</td>
+<td data-label="Work">Internal audit of the ISMS</td>
+<td data-label="Done by">An outside auditor, arranged by Internal Audit</td>
+<td data-label="Why it is in scope">Clause 9.2</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Functions that are only partly in scope</strong></p>
+<p><strong>Teams that are only partly in scope</strong></p>
 <table class="wide">
 <thead>
 <tr>
-<th>Function</th>
+<th>Team</th>
 <th>In scope for</th>
-<th>How the separation is enforced</th>
-<th>Last verified</th>
+<th>What keeps the two halves apart</th>
+<th>Tested</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Function">[Name]</td>
-<td data-label="In scope for">[The work that touches in-scope data]</td>
-<td data-label="How the separation is enforced"><strong>The technical control, not the intention</strong> — portfolio permissions, record-level filtering, a separate directory group</td>
-<td data-label="Last verified">[Date]</td>
+<td data-label="Team">Loan Operations</td>
+<td data-label="In scope for">27 of 52 people, digital cases</td>
+<td data-label="What keeps the two halves apart">Permissions in the loan system. Staff who only do branch loans cannot open a digital-loan record</td>
+<td data-label="Tested">April, by the IT Manager, with a branch-only login</td>
+</tr>
+<tr>
+<td data-label="Team">Credit and Underwriting</td>
+<td data-label="In scope for">6 of 41 people, referred digital cases</td>
+<td data-label="What keeps the two halves apart">The same permissions in the loan system</td>
+<td data-label="Tested">April, the same test</td>
+</tr>
+<tr>
+<td data-label="Team">Customer Service</td>
+<td data-label="In scope for">19 of 27 people, digital cases</td>
+<td data-label="What keeps the two halves apart">Permissions in the CRM and the loan system</td>
+<td data-label="Tested">April, the same test</td>
+</tr>
+<tr>
+<td data-label="Team">Collections call centre</td>
+<td data-label="In scope for">14 of 23 people, digital accounts</td>
+<td data-label="What keeps the two halves apart">Permissions in the loan system, and separate call lists in the dialer</td>
+<td data-label="Tested">April, the same test</td>
 </tr>
 </tbody>
 </table>
-<p><strong>If the other half uses the same system, the system has to keep them apart, and somebody has to have tested it.</strong></p>
-<p><strong>Interfaces</strong></p>
+<p><strong>Where the scope meets the outside</strong></p>
 <table class="wide">
 <thead>
 <tr>
-<th>Interface</th>
+<th>Connection</th>
 <th>What crosses it</th>
-<th>Control</th>
+<th>How it is controlled</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Interface">[Out-of-scope population] to [in-scope system]</td>
-<td data-label="What crosses it">What data is visible</td>
-<td data-label="Control">How the boundary is enforced, <strong>and the date it was last verified</strong></td>
+<td data-label="Connection">Branch network to head office</td>
+<td data-label="What crosses it">Branches share the company network and Active Directory</td>
+<td data-label="How it is controlled">The branches are kept on a separate part of the network, and only named groups can reach the platform. Tested in April. RSK-23</td>
+</tr>
+<tr>
+<td data-label="Connection">Sales to the CRM</td>
+<td data-label="What crosses it">Customer leads</td>
+<td data-label="How it is controlled">Permissions hide digital-loan customers from Sales. Tested in April</td>
+</tr>
+<tr>
+<td data-label="Connection">Call centre to field collections and agencies</td>
+<td data-label="What crosses it">Accounts that need a visit</td>
+<td data-label="How it is controlled">The loan system changes the status of the case, and nobody can do it by hand. It leaves a record</td>
 </tr>
 </tbody>
 </table>
+<p><strong>If something you exclude still receives your data, treat it as a supplier</strong>, and raise the action on the same day.</p>
 </article>
 <nav class="pn"><a href="exhibit-4-information-security-objectives.html">← Exhibit 4: Information security objectives</a><a href="exhibit-6-external-and-internal-issues.html">Exhibit 6: External and internal issues →</a></nav>
 </main>

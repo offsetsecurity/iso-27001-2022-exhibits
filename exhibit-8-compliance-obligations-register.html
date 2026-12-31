@@ -13,34 +13,90 @@
 <main>
 <h1>Exhibit 8: Compliance obligations register</h1>
 <p class="for">The laws, rules and contracts you must follow. <span class="tag">Covers Clause 4.2 and A.5.31</span></p>
-<div class="dl"><a href="downloads/Exhibit-08-Compliance-obligations-register.docx" download>Download for Word</a><a href="downloads/Exhibit-08-Compliance-obligations-register.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-08-Compliance-obligations-register.docx" download>Download blank Word file</a><a href="downloads/Exhibit-08-Compliance-obligations-register.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
-<p><strong>Document ref: ISMS-010 | Version 1.0</strong></p>
+<p><strong>Document ref: ISMS-010 | Version 1.0</strong><br>
+Owner: Head of Compliance</p>
 <table class="wide">
 <thead>
 <tr>
-<th>Obligation</th>
-<th>Source</th>
-<th>Instrument and clause</th>
-<th>What it requires operationally</th>
+<th>Rule</th>
+<th>Where it is written</th>
+<th>What we must do</th>
 <th>Owner</th>
-<th>Evidence</th>
+<th>Proof</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Obligation">[Obligation]</td>
-<td data-label="Source">Statute / regulator / contract</td>
-<td data-label="Instrument and clause"><strong>Named instrument, section, and date</strong></td>
-<td data-label="What it requires operationally">The action, in operational terms</td>
-<td data-label="Owner">Named person</td>
-<td data-label="Evidence">Where the proof lives</td>
+<td data-label="Rule">Report cyber incidents to CERT-In</td>
+<td data-label="Where it is written">CERT-In directions, 28 April 2022, under section 70B(6) of the IT Act, 2000</td>
+<td data-label="What we must do">Report <strong>within six hours</strong> of noticing the incident or being told about it</td>
+<td data-label="Owner">Head of Compliance</td>
+<td data-label="Proof">Incident register, and a copy of each report</td>
+</tr>
+<tr>
+<td data-label="Rule">Keep system logs</td>
+<td data-label="Where it is written">The same CERT-In directions</td>
+<td data-label="What we must do">Keep the logs of all systems for <strong>180 days, inside India</strong></td>
+<td data-label="Owner">IT Manager</td>
+<td data-label="Proof">Log source register, and the retention setting</td>
+</tr>
+<tr>
+<td data-label="Rule">Report cyber incidents to RBI</td>
+<td data-label="Where it is written">RBI's NBFC directions on cybersecurity and technology, 31 July 2026, paragraph 141</td>
+<td data-label="What we must do">Report on RBI's DAKSH portal <strong>within six hours</strong> of finding the incident</td>
+<td data-label="Owner">Head of Compliance</td>
+<td data-label="Proof">Incident register, and a copy of each report</td>
+</tr>
+<tr>
+<td data-label="Rule">Keep digital-loan data in India</td>
+<td data-label="Where it is written">RBI's NBFC Credit Facilities Directions, 2025, paragraph 14</td>
+<td data-label="What we must do">Store all data only on servers in India. If it is processed abroad, delete it there and bring it back <strong>within 24 hours</strong></td>
+<td data-label="Owner">Head of Digital Lending</td>
+<td data-label="Proof">Hosting confirmation from every supplier</td>
+</tr>
+<tr>
+<td data-label="Rule">Protect personal data</td>
+<td data-label="Where it is written">Digital Personal Data Protection Act, 2023, section 8(5)</td>
+<td data-label="What we must do">Protect all personal data we hold, <strong>and the data our suppliers hold for us</strong></td>
+<td data-label="Owner">CISO</td>
+<td data-label="Proof">Statement of Applicability</td>
+</tr>
+<tr>
+<td data-label="Rule">Have a contract with every processor</td>
+<td data-label="Where it is written">The same Act, section 8(2)</td>
+<td data-label="What we must do">No company may handle our customers' data without a valid contract. The contract must include security terms</td>
+<td data-label="Owner">Head of Legal</td>
+<td data-label="Proof">Supplier register, and the signed contracts</td>
+</tr>
+<tr>
+<td data-label="Rule">Tell people about a data breach</td>
+<td data-label="Where it is written">The same Act, section 8(6)</td>
+<td data-label="What we must do">Tell the Data Protection Board <strong>and every affected customer</strong></td>
+<td data-label="Owner">Head of Compliance</td>
+<td data-label="Proof">Incident register, and copies of the messages</td>
+</tr>
+<tr>
+<td data-label="Rule">Delete data we no longer need</td>
+<td data-label="Where it is written">The same Act, section 8(7)</td>
+<td data-label="What we must do">Delete it when its purpose is over, unless another law says to keep it. Make our suppliers delete it too</td>
+<td data-label="Owner">Head of Loan Operations</td>
+<td data-label="Proof">Deletion records</td>
+</tr>
+<tr>
+<td data-label="Rule">The bank's contract</td>
+<td data-label="Where it is written">Co-lending agreement, schedule 2</td>
+<td data-label="What we must do">Tell the bank about incidents in the agreed time, let it audit us, and keep its data in India</td>
+<td data-label="Owner">ISMS Lead Implementer</td>
+<td data-label="Proof">Incident register, and the certificate</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Say what you have to do.</strong> <em>"Report a reportable incident within six hours of becoming aware"</em> can be checked. <em>"Comply with directions"</em> cannot.</p>
-<p><strong>Reviewed</strong> every year and when a law or contract changes. Name the person who watches for changes.</p>
+<p><strong>Say what you have to do.</strong> <em>"Report within six hours"</em> can be checked. <em>"Comply with directions"</em> cannot.</p>
+<p><strong>These are Indian rules, checked in December 2026.</strong> The main duties in the data protection law start in May 2027. Rules change, so read the current text, and use the laws of your own country.</p>
+<p><strong>Review:</strong> every year, and when a law or a contract changes. The Head of Compliance watches for changes.</p>
 </article>
 <nav class="pn"><a href="exhibit-7-interested-parties-register.html">← Exhibit 7: Interested parties register</a><a href="exhibit-9-information-asset-inventory.html">Exhibit 9: Information asset inventory →</a></nav>
 </main>

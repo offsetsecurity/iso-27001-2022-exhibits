@@ -13,35 +13,36 @@
 <main>
 <h1>Exhibit 24: Supplier register</h1>
 <p class="for">Your suppliers, and what to ask each one. <span class="tag">Covers A.5.19 to A.5.23</span></p>
-<div class="dl"><a href="downloads/Exhibit-24-Supplier-register.docx" download>Download for Word</a><a href="downloads/Exhibit-24-Supplier-register.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-24-Supplier-register.docx" download>Download blank Word file</a><a href="downloads/Exhibit-24-Supplier-register.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-030 | Version 1.0</strong><br>
+Owner: ISMS Lead Implementer, with the Head of Legal<br>
 Supports A.5.19 to A.5.23</p>
 <p><strong>Put suppliers in groups before you ask them anything.</strong></p>
 <table class="wide">
 <thead>
 <tr>
 <th>Tier</th>
-<th>Test</th>
-<th>What you ask for</th>
+<th>Which suppliers</th>
+<th>What we ask for</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="Tier"><strong>1</strong></td>
-<td data-label="Test">Holds or processes in-scope information</td>
-<td data-label="What you ask for">Full assurance: certification <strong>with its scope read</strong>, security schedule in contract, incident notification terms, right to audit or an accepted report</td>
+<td data-label="Which suppliers">Lending stops if they fail, or they hold a very large part of our customer data</td>
+<td data-label="What we ask for">An independent certificate or report, <strong>and we read its scope</strong>. Security terms in the contract. The right to audit them</td>
 </tr>
 <tr>
 <td data-label="Tier"><strong>2</strong></td>
-<td data-label="Test">Access to in-scope systems, no data at rest</td>
-<td data-label="What you ask for">Security schedule, incident notification, evidence of access controls</td>
+<td data-label="Which suppliers">They hold or handle some of our customer data</td>
+<td data-label="What we ask for">Security terms in the contract. A certificate or report, or a short questionnaire with 14 questions</td>
 </tr>
 <tr>
 <td data-label="Tier"><strong>3</strong></td>
-<td data-label="Test">No access to in-scope information or systems</td>
-<td data-label="What you ask for">Standard contract terms. <strong>No questionnaire</strong></td>
+<td data-label="Which suppliers">One person or a small firm that handles customer data for a short time</td>
+<td data-label="What we ask for">One page of security rules, signed. <strong>No questionnaire</strong></td>
 </tr>
 </tbody>
 </table>
@@ -49,66 +50,136 @@ Supports A.5.19 to A.5.23</p>
 <thead>
 <tr>
 <th>Supplier</th>
-<th>Service</th>
+<th>What they do</th>
 <th>Tier</th>
-<th>Data held</th>
-<th>Contract security terms</th>
-<th>Assurance held</th>
-<th><strong>Scope of that assurance</strong></th>
-<th>Review</th>
+<th>Data they hold</th>
+<th>Security terms in the contract</th>
+<th>Proof we have</th>
+<th><strong>What the proof really covers</strong></th>
+<th>Next review</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Supplier">[Name]</td>
-<td data-label="Service">[What they do]</td>
-<td data-label="Tier">1–3</td>
-<td data-label="Data held">Which asset references</td>
-<td data-label="Contract security terms">Yes / No / <strong>At renewal, with the date</strong></td>
-<td data-label="Assurance held">Certificate, report, or none</td>
-<td data-label="Scope of that assurance"><strong>What the certificate actually covers</strong></td>
-<td data-label="Review">Date</td>
+<td data-label="Supplier">Loan system vendor</td>
+<td data-label="What they do">Runs the loan system</td>
+<td data-label="Tier">1</td>
+<td data-label="Data they hold">The whole loan book. IA-04 to IA-08</td>
+<td data-label="Security terms in the contract"><strong>At the renewal on 12 February.</strong> A signed letter protects us until then. RSK-11</td>
+<td data-label="Proof we have">ISO 27001 certificate, checked on the public register</td>
+<td data-label="What the proof really covers"><strong>Not the data centre that holds our data.</strong> So we also have the right to audit them</td>
+<td data-label="Next review">February</td>
+</tr>
+<tr>
+<td data-label="Supplier">AWS</td>
+<td data-label="What they do">Hosts the lending platform, Mumbai region</td>
+<td data-label="Tier">1</td>
+<td data-label="Data they hold">IA-09, IA-10 and the platform's customer data</td>
+<td data-label="Security terms in the contract">Yes. Standard terms, read and accepted</td>
+<td data-label="Proof we have">Public audit reports</td>
+<td data-label="What the proof really covers">The services and the region we use</td>
+<td data-label="Next review">August</td>
+</tr>
+<tr>
+<td data-label="Supplier">Payment gateway</td>
+<td data-label="What they do">Moves payments</td>
+<td data-label="Tier">1</td>
+<td data-label="Data they hold">Bank details. IA-06</td>
+<td data-label="Security terms in the contract">Yes, in the first agreement</td>
+<td data-label="Proof we have">SOC 2 report, under a confidentiality agreement</td>
+<td data-label="What the proof really covers">The service we use. RSK-15</td>
+<td data-label="Next review">August</td>
+</tr>
+<tr>
+<td data-label="Supplier">eKYC provider</td>
+<td data-label="What they do">Checks identity</td>
+<td data-label="Tier">2</td>
+<td data-label="Data they hold">Identity documents. IA-01</td>
+<td data-label="Security terms in the contract"><strong>Not yet.</strong> The Head of Legal is adding them. RSK-01</td>
+<td data-label="Proof we have">Short questionnaire, not complete</td>
+<td data-label="What the proof really covers">Nothing yet, so this stays open</td>
+<td data-label="Next review">Every month until it is closed</td>
+</tr>
+<tr>
+<td data-label="Supplier">Credit bureau</td>
+<td data-label="What they do">Gives credit history</td>
+<td data-label="Tier">2</td>
+<td data-label="Data they hold">Credit data. IA-04</td>
+<td data-label="Security terms in the contract">Yes, in the form its regulator requires</td>
+<td data-label="Proof we have">Its standard security report</td>
+<td data-label="What the proof really covers">The service we use</td>
+<td data-label="Next review">August</td>
+</tr>
+<tr>
+<td data-label="Supplier">Backup site provider, Bengaluru</td>
+<td data-label="What they do">Rents us space for our backup servers</td>
+<td data-label="Tier">2</td>
+<td data-label="Data they hold">A copy of our data</td>
+<td data-label="Security terms in the contract"><strong>Not yet.</strong> The Head of Legal is adding them</td>
+<td data-label="Proof we have">ISO 27001 certificate</td>
+<td data-label="What the proof really covers">The exact building where our servers are</td>
+<td data-label="Next review">August, and six weeks before the certificate ends</td>
+</tr>
+<tr>
+<td data-label="Supplier">Collection agencies (5)</td>
+<td data-label="What they do">Recover unpaid loans</td>
+<td data-label="Tier">2</td>
+<td data-label="Data they hold">Contact details and recovery notes. IA-02, IA-08</td>
+<td data-label="Security terms in the contract"><strong>New terms sent to all five.</strong> RSK-20</td>
+<td data-label="Proof we have">Short questionnaire</td>
+<td data-label="What the proof really covers">Their own offices and staff</td>
+<td data-label="Next review">August</td>
+</tr>
+<tr>
+<td data-label="Supplier">Selling agents (DSAs, about 60)</td>
+<td data-label="What they do">Bring in new customers</td>
+<td data-label="Tier">3</td>
+<td data-label="Data they hold">Identity documents, for a short time. IA-01</td>
+<td data-label="Security terms in the contract"><strong>One page of rules, sent to all sixty.</strong> RSK-24</td>
+<td data-label="Proof we have">The signed page</td>
+<td data-label="What the proof really covers">What the agent promised</td>
+<td data-label="Next review">When the agreement renews</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Read the scope of every certificate.</strong> Check that it covers the service, the place and the company you use.</p>
-<p><strong>If the contract says nothing about security and you must wait for the renewal, put something in place until then</strong>, and record it here.</p>
-<p><strong>These cost a supplier nothing.</strong> Ask for them when a certificate is refused or does not cover you.</p>
+<p><strong>What protects us until the loan system vendor's contract renews</strong></p>
+<p>The vendor agreed to this on a call with the CTO in August. Jonita confirmed it by email the same day, and both companies signed the letter.</p>
 <table>
 <thead>
 <tr>
-<th>Ask for</th>
-<th>Why</th>
+<th>What the vendor promised</th>
+<th>Why we asked</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Ask for">They process your data only on your instructions</td>
-<td data-label="Why">Stops secondary use</td>
+<td data-label="What the vendor promised">They use our data only on our instructions</td>
+<td data-label="Why we asked">They cannot use it for anything else</td>
 </tr>
 <tr>
-<td data-label="Ask for">Confirmation of where the data is hosted</td>
-<td data-label="Why">You cannot assess a location you do not know</td>
+<td data-label="What the vendor promised">The data is hosted in India, in a named place</td>
+<td data-label="Why we asked">We must be able to prove it to RBI and the bank</td>
 </tr>
 <tr>
-<td data-label="Ask for">Their sub-processors named, and approval before adding more</td>
-<td data-label="Why">Your data reaches people you never contracted with</td>
+<td data-label="What the vendor promised">They name every other company that touches our data, and ask us before they add one</td>
+<td data-label="Why we asked">Otherwise our data reaches companies we do not know</td>
 </tr>
 <tr>
-<td data-label="Ask for">Breach notification within a stated number of hours</td>
-<td data-label="Why">You hear it from them, not from your customer</td>
+<td data-label="What the vendor promised">They tell us about a breach within 24 hours</td>
+<td data-label="Why we asked">We hear it from them, not from a customer</td>
 </tr>
 <tr>
-<td data-label="Ask for">Deletion or return on your instruction</td>
-<td data-label="Why">Ends the relationship cleanly</td>
+<td data-label="What the vendor promised">They delete the data or give it back when we ask</td>
+<td data-label="Why we asked">We can leave them safely</td>
 </tr>
 <tr>
-<td data-label="Ask for">A right to audit, or a report you can read</td>
-<td data-label="Why">Turns hope into evidence</td>
+<td data-label="What the vendor promised">We can audit them</td>
+<td data-label="Why we asked">Their certificate does not cover our data centre</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Send a confirming email the same day a supplier agrees to something</strong>, and file it here.</p>
+<p><strong>These cost a supplier nothing.</strong> Ask for them when a certificate is refused or does not cover you.</p>
+<p><strong>A new supplier goes into this register before it gets any data.</strong></p>
 </article>
 <nav class="pn"><a href="exhibit-23-secure-development-and-vulnerability-management.html">← Exhibit 23: Secure development and vulnerability management</a><a href="exhibit-25-incident-procedure-and-register.html">Exhibit 25: Incident procedure and register →</a></nav>
 </main>
