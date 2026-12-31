@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exhibit 27: Business continuity and recovery testing (A.5.29, A.5.30, A.8.13, A.8.14)</title>
+<meta name="description" content="Keeping the service running, and proving that backups work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d2b3a%27/%3E%3Cpath d=%27M8 17l5 5 11-12%27 stroke=%27%23d9a441%27 stroke-width=%274%27 fill=%27none%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a href="index.html">ISO 27001:2022 Exhibits</a></header>
+<main>
+<h1>Exhibit 27: Business continuity and recovery testing</h1>
+<p class="for">Keeping the service running, and proving that backups work. <span class="tag">Covers A.5.29, A.5.30, A.8.13, A.8.14</span></p>
+<div class="dl"><a href="downloads/Exhibit-27-Business-continuity-and-recovery-testing.docx" download>Download for Word</a></div>
+<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<article class="doc">
+<p><strong>Document ref: ISMS-034 | Version 1.0</strong><br>
+Supports A.5.29, A.5.30, A.8.13, A.8.14</p>
+<p><strong>1. What must come back, and how fast</strong> — agreed with the business, not assumed by IT</p>
+<table class="wide">
+<thead>
+<tr>
+<th>Service</th>
+<th>RTO</th>
+<th>RPO</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Service">[Service]</td>
+<td data-label="RTO" class="blank"></td>
+<td data-label="RPO" class="blank"></td>
+<td data-label="Basis"><strong>Where the number came from</strong> — contract, regulator, or customer expectation</td>
+</tr>
+<tr>
+<td data-label="Service">[Vendor-operated service]</td>
+<td data-label="RTO"><strong>Vendor-defined, not within our control</strong></td>
+<td data-label="RPO">Vendor-defined</td>
+<td data-label="Basis"><strong>Risk reference. State whether a contractual commitment exists</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>2. Security during disruption</strong> — the controls that may be relaxed, and who decides</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>During disruption</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Control">Authentication and MFA</td>
+<td data-label="During disruption"><strong>Never relaxed. No emergency shared accounts</strong></td>
+</tr>
+<tr>
+<td data-label="Control">Access approval</td>
+<td data-label="During disruption">May be verbal, <strong>recorded within 24 hours</strong></td>
+</tr>
+<tr>
+<td data-label="Control">Logging</td>
+<td data-label="During disruption"><strong>Must continue.</strong> Local logs preserved and forwarded later</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3. Testing</strong></p>
+<table class="pairs">
+<tbody>
+<tr>
+<td data-label=""><strong>Restore test</strong></td>
+<td data-label=""><strong>A file is restored from backup and opened.</strong> Quarterly. <strong>A backup job reporting success is not evidence that a backup exists</strong></td>
+</tr>
+<tr>
+<td data-label="">Failover test</td>
+<td data-label="">Annually. Scope, date, participants, outcome, and what failed</td>
+</tr>
+<tr>
+<td data-label=""><strong>Evidence retained</strong></td>
+<td data-label="">What was restored, by whom, when, and whether it worked</td>
+</tr>
+</tbody>
+</table>
+<p><strong>If a recovery test slips, escalate it. Do not just book it again.</strong></p>
+</article>
+<nav class="pn"><a href="exhibit-26-physical-and-environmental-control-set.html">← Exhibit 26: Physical and environmental control set</a><a href="exhibit-28-awareness-programme.html">Exhibit 28: Awareness programme →</a></nav>
+</main>
+<footer><p>These documents go with the book <b>No Budget This Quarter</b>, about putting ISO 27001 in place.</p><p>© 2026 Offset Security. This site is not published or approved by ISO. You need your own copy of the standard.</p></footer>
+</body>
+</html>
