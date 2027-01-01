@@ -13,102 +13,193 @@
 <main>
 <h1>Exhibit 12: Risk methodology and impact criteria</h1>
 <p class="for">How you score a risk, so two people reach the same answer. <span class="tag">Covers Clause 6.1.2</span></p>
-<div class="dl"><a href="downloads/Exhibit-12-Risk-methodology-and-impact-criteria.docx" download>Download for Word</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-12-Risk-methodology-and-impact-criteria.docx" download>Download blank Word file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-018 | Version 1.0</strong><br>
+Approved by: Steering Committee<br>
 <strong>Mandatory documented information — Clause 6.1.2</strong></p>
-<p><strong>Scale.</strong> Likelihood 1–5, impact 1–5, risk score = likelihood × impact.</p>
-<p><strong>Likelihood — stated over a defined period</strong></p>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="">1 — Rare</td>
-<td data-label="Meaning">Would not be expected <strong>within the next 12 months</strong></td>
-</tr>
-<tr>
-<td data-label="">2 — Unlikely</td>
-<td data-label="Meaning">Could occur within 12 months, but is not expected</td>
-</tr>
-<tr>
-<td data-label="">3 — Possible</td>
-<td data-label="Meaning">Might reasonably occur within 12 months</td>
-</tr>
-<tr>
-<td data-label="">4 — Likely</td>
-<td data-label="Meaning">Expected to occur at least once within 12 months</td>
-</tr>
-<tr>
-<td data-label="">5 — Almost certain</td>
-<td data-label="Meaning">Expected to occur repeatedly within 12 months, or is occurring now</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Impact — five dimensions, highest wins</strong></p>
+<p><strong>1. The formula</strong></p>
+<p><strong>Risk score = likelihood × impact.</strong> Both go from 1 to 5.</p>
+<p><strong>2. Impact: how bad would it be?</strong></p>
 <table class="wide">
 <thead>
 <tr>
-<th>Level</th>
-<th>Customer harm</th>
-<th>Regulatory</th>
-<th>Financial</th>
-<th>Operational</th>
-<th>Reputational</th>
+<th>Impact</th>
+<th>Customers</th>
+<th>Daily work</th>
+<th>Money and the law</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Level"><strong>1</strong></td>
-<td data-label="Customer harm">None</td>
-<td data-label="Regulatory">None</td>
-<td data-label="Financial">[band]</td>
-<td data-label="Operational">Under 1 hour, non-critical</td>
-<td data-label="Reputational">None</td>
+<td data-label="Impact"><strong>1 Very low</strong></td>
+<td data-label="Customers">No harm</td>
+<td data-label="Daily work">Stops for less than an hour</td>
+<td data-label="Money and the law">Below ₹5 lakh <em>($6,000)</em></td>
 </tr>
 <tr>
-<td data-label="Level"><strong>2</strong></td>
-<td data-label="Customer harm">Inconvenience to a few</td>
-<td data-label="Regulatory">Internal observation</td>
-<td data-label="Financial">[band]</td>
-<td data-label="Operational">Under 4 hours to the core service</td>
-<td data-label="Reputational">Complaint, resolved locally</td>
+<td data-label="Impact"><strong>2 Low</strong></td>
+<td data-label="Customers">A few customers have some trouble</td>
+<td data-label="Daily work">Stops for a few hours</td>
+<td data-label="Money and the law">Up to ₹25 lakh <em>($30,000)</em></td>
 </tr>
 <tr>
-<td data-label="Level"><strong>3</strong></td>
-<td data-label="Customer harm">Personal data of a small number exposed, no financial harm</td>
-<td data-label="Regulatory">Reportable, no penalty expected</td>
-<td data-label="Financial">[band]</td>
-<td data-label="Operational">Core service unavailable for a working day</td>
-<td data-label="Reputational">Local coverage</td>
+<td data-label="Impact"><strong>3 Medium</strong></td>
+<td data-label="Customers">Data of a few customers gets out</td>
+<td data-label="Daily work">Stops for a day</td>
+<td data-label="Money and the law">Up to ₹1 crore <em>($120,000)</em>, or we must report it</td>
 </tr>
 <tr>
-<td data-label="Level"><strong>4</strong></td>
-<td data-label="Customer harm">Data of many exposed, realistic potential for fraud</td>
-<td data-label="Regulatory">Regulatory action likely</td>
-<td data-label="Financial">[band]</td>
-<td data-label="Operational">Unavailable for several days</td>
-<td data-label="Reputational">Sustained coverage</td>
+<td data-label="Impact"><strong>4 High</strong></td>
+<td data-label="Customers">Data of many customers gets out</td>
+<td data-label="Daily work">Stops for several days</td>
+<td data-label="Money and the law">Up to ₹5 crore <em>($600,000)</em>, or a penalty is likely</td>
 </tr>
 <tr>
-<td data-label="Level"><strong>5</strong></td>
-<td data-label="Customer harm">Widespread exposure, fraud occurring</td>
-<td data-label="Regulatory">Licence conditions at risk</td>
-<td data-label="Financial">[band]</td>
-<td data-label="Operational">Unable to operate for a week or more</td>
-<td data-label="Reputational">National coverage</td>
+<td data-label="Impact"><strong>5 Very high</strong></td>
+<td data-label="Customers">Data of most customers gets out, and it is used to cheat them</td>
+<td data-label="Daily work">Stops for a week or more</td>
+<td data-label="Money and the law">Above ₹5 crore <em>($600,000)</em>, or we could lose our licence</td>
 </tr>
 </tbody>
 </table>
-<p><strong>If there is no incident history, likelihood is a judgement.</strong> Two or more people score on their own, talk about the differences, and <strong>write down the reason for the agreed score.</strong></p>
-<p><strong>Bands.</strong> Low 1–4 · Medium 5–9 · High 10–14 · Critical 15–25.</p>
-<p><strong>There are four treatments:</strong> modify, share, avoid, accept. "Monitor" is not one of them. An acceptance needs a signature.</p>
-<p><strong>Reviewed</strong> quarterly, on significant change, and after any incident.</p>
+<p>If the columns give different levels, use the highest one.</p>
+<p><strong>3. Likelihood: how likely is it in the next 12 months?</strong></p>
+<table>
+<thead>
+<tr>
+<th>Likelihood</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Likelihood"><strong>1 Rare</strong></td>
+<td data-label="What it means">We would be very surprised if it happened <strong>in the next 12 months</strong></td>
+</tr>
+<tr>
+<td data-label="Likelihood"><strong>2 Unlikely</strong></td>
+<td data-label="What it means">It could happen in the next 12 months, but we do not expect it</td>
+</tr>
+<tr>
+<td data-label="Likelihood"><strong>3 Possible</strong></td>
+<td data-label="What it means">It happens to companies like ours, and it may happen to us in the next 12 months</td>
+</tr>
+<tr>
+<td data-label="Likelihood"><strong>4 Likely</strong></td>
+<td data-label="What it means">We expect it to happen at least once in the next 12 months</td>
+</tr>
+<tr>
+<td data-label="Likelihood"><strong>5 Almost certain</strong></td>
+<td data-label="What it means">We expect it more than once in the next 12 months, or it is happening now</td>
+</tr>
+</tbody>
+</table>
+<p>Use the incident register first. If it has nothing on this risk, use your judgement and <strong>write down the reason.</strong></p>
+<p><strong>4. What the score means</strong></p>
+<table class="wide">
+<thead>
+<tr>
+<th>Score</th>
+<th>Level of risk</th>
+<th>What we do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Score">1–4</td>
+<td data-label="Level of risk"><strong>Low</strong></td>
+<td data-label="What we do">Accept it, or fix it if the fix is easy</td>
+</tr>
+<tr>
+<td data-label="Score">5–9</td>
+<td data-label="Level of risk"><strong>Medium</strong></td>
+<td data-label="What we do">Fix it, or somebody accepts it in writing</td>
+</tr>
+<tr>
+<td data-label="Score">10–14</td>
+<td data-label="Level of risk"><strong>High</strong></td>
+<td data-label="What we do">Fix it. Only a senior person can accept it</td>
+</tr>
+<tr>
+<td data-label="Score">15–25</td>
+<td data-label="Level of risk"><strong>Critical</strong></td>
+<td data-label="What we do">Fix it first. Only the CEO can accept it</td>
+</tr>
+</tbody>
+</table>
+<p>Who can accept a risk is in <a href="exhibit-13-risk-acceptance-authority.html">ISMS-019, Exhibit 13: Risk acceptance authority</a>.</p>
+<p><strong>5. The steps</strong></p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What we do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Step"><strong>1. Find the risks</strong></td>
+<td data-label="What we do">Take the asset inventory, <a href="exhibit-9-information-asset-inventory.html">ISMS-014, Exhibit 9: Information asset inventory</a>. For each row, ask what could go wrong</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>2. Write the risk</strong></td>
+<td data-label="What we do">In one sentence: the cause, what happens, and the harm it does</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>3. Name the owner</strong></td>
+<td data-label="What we do">One person, not a department</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>4. Score it twice</strong></td>
+<td data-label="What we do">Once with no protection, and once with the protection we have today</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>5. Decide what to do</strong></td>
+<td data-label="What we do">Reduce the risk, share it, avoid it, or accept it. "Watch it" is not a decision</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>6. Choose the controls</strong></td>
+<td data-label="What we do">Choose them from the risks. Then use Annex A as a checklist, to see if we missed anything</td>
+</tr>
+<tr>
+<td data-label="Step"><strong>7. Do it again</strong></td>
+<td data-label="What we do">Every year, when something big changes, and after a serious incident</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nobody scores a risk alone.</strong> The risk owner is always there. If people do not agree, they write down why they chose the final score.</p>
+<p><strong>6. One example</strong></p>
+<p><em>Somebody breaks into the test system, and copies the real customer data in it.</em></p>
+<table class="wide">
+<thead>
+<tr>
+<th></th>
+<th>Likelihood</th>
+<th>Impact</th>
+<th>Score</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">With no protection</td>
+<td data-label="Likelihood">3</td>
+<td data-label="Impact">4</td>
+<td data-label="Score"><strong>12 High</strong></td>
+<td data-label="Why">It happens to companies like ours, and the data of many customers would get out</td>
+</tr>
+<tr>
+<td data-label="">With the protection we have today</td>
+<td data-label="Likelihood">2</td>
+<td data-label="Impact">4</td>
+<td data-label="Score"><strong>8 Medium</strong></td>
+<td data-label="Why">Nobody can reach the system from outside the office</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Use your own amounts of money.</strong> A small loss for a bank can close a small company.</p>
 </article>
 <nav class="pn"><a href="exhibit-11-supporting-asset-register.html">← Exhibit 11: Supporting asset register</a><a href="exhibit-13-risk-acceptance-authority.html">Exhibit 13: Risk acceptance authority →</a></nav>
 </main>

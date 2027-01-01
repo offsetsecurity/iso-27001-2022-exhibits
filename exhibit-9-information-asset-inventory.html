@@ -13,136 +13,151 @@
 <main>
 <h1>Exhibit 9: Information asset inventory</h1>
 <p class="for">What information you have, who owns it and where it lives. <span class="tag">Covers A.5.9</span></p>
-<div class="dl"><a href="downloads/Exhibit-09-Information-asset-inventory.docx" download>Download for Word</a><a href="downloads/Exhibit-09-Information-asset-inventory.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-09-Information-asset-inventory.docx" download>Download blank Word file</a><a href="downloads/Exhibit-09-Information-asset-inventory.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-014 | Version 1.0</strong><br>
-Owner: ISMS Lead Implementer | Review: quarterly and on significant change</p>
+Owner: ISMS Lead Implementer | Checked: every three months, and when something important changes</p>
 <table class="wide">
 <thead>
 <tr>
 <th>#</th>
-<th>Information asset</th>
+<th>Information</th>
 <th>What it is</th>
 <th>Owner</th>
 <th>Custodian</th>
-<th>Classification</th>
-<th>Where it lives</th>
+<th>Level</th>
+<th>Where it is</th>
+<th>The owner checks who has access</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="#" class="code">IA-01</td>
-<td data-label="Information asset">Customer identity records</td>
-<td data-label="What it is">KYC documents, verification results, photographs</td>
+<td data-label="Information">Customer identity records</td>
+<td data-label="What it is">KYC documents, photographs, and the result of the national ID (Aadhaar card in India) check</td>
 <td data-label="Owner">Head of Loan Operations</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">eKYC provider, LMS, platform</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">eKYC provider, loan system (LMS), the app, selling agents (DSAs)</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-02</td>
-<td data-label="Information asset">Customer contact records</td>
+<td data-label="Information">Customer contact records</td>
 <td data-label="What it is">Name, address, phone, email</td>
 <td data-label="Owner">Head of Customer Service</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">CRM, LMS, dialer</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">CRM, LMS, call centre dialer, selling agents, collection agencies</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-03</td>
-<td data-label="Information asset">Loan applications in progress</td>
-<td data-label="What it is">Application data before approval</td>
+<td data-label="Information">Loan applications in progress</td>
+<td data-label="What it is">What the customer fills in before approval</td>
 <td data-label="Owner">Head of Digital Lending</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">Platform, LMS</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">The app, LMS</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-04</td>
-<td data-label="Information asset">Credit assessment data</td>
-<td data-label="What it is">Bureau reports, scoring, underwriting notes</td>
+<td data-label="Information">Credit assessment data</td>
+<td data-label="What it is">Credit bureau reports, scores, and notes from the credit team</td>
 <td data-label="Owner">Head of Credit</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">LMS</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">Credit bureau, LMS</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-05</td>
-<td data-label="Information asset">Loan agreements</td>
-<td data-label="What it is">Executed agreements, e-signatures</td>
+<td data-label="Information">Loan agreements</td>
+<td data-label="What it is">Signed agreements</td>
 <td data-label="Owner">Head of Loan Operations</td>
 <td data-label="Custodian">LMS vendor</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">LMS</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">LMS</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-06</td>
-<td data-label="Information asset">Bank and mandate details</td>
-<td data-label="What it is">Account numbers, mandate references</td>
+<td data-label="Information">Bank details</td>
+<td data-label="What it is">Account numbers, and permission to collect payments</td>
 <td data-label="Owner">Head of Loan Operations</td>
 <td data-label="Custodian">Payment gateway</td>
-<td data-label="Classification"><strong>Restricted</strong></td>
-<td data-label="Where it lives">Payment gateway, LMS</td>
+<td data-label="Level"><strong>Restricted</strong></td>
+<td data-label="Where it is">Payment gateway, LMS</td>
+<td data-label="The owner checks who has access"><strong>Every three months</strong></td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-07</td>
-<td data-label="Information asset">Repayment records</td>
-<td data-label="What it is">Schedules, payments, arrears status</td>
+<td data-label="Information">Repayment records</td>
+<td data-label="What it is">What was paid, what is due, and what is late</td>
 <td data-label="Owner">Head of Loan Operations</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">LMS, dialer</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">LMS, dialer</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-08</td>
-<td data-label="Information asset">Collections and recovery notes</td>
-<td data-label="What it is">Contact attempts, promises to pay, default notes</td>
+<td data-label="Information">Collections notes</td>
+<td data-label="What it is">Calls made, promises to pay, and unpaid loans</td>
 <td data-label="Owner">Head of Collections</td>
 <td data-label="Custodian">IT</td>
-<td data-label="Classification">Confidential</td>
-<td data-label="Where it lives">Dialer, LMS, agency systems</td>
+<td data-label="Level">Confidential</td>
+<td data-label="Where it is">Dialer, LMS, collection agencies</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-09</td>
-<td data-label="Information asset">Platform source code</td>
-<td data-label="What it is">Application code</td>
+<td data-label="Information">Source code of the app</td>
+<td data-label="What it is">The code DFS wrote</td>
 <td data-label="Owner">Head of Digital Lending</td>
-<td data-label="Custodian">Head of Digital Lending</td>
-<td data-label="Classification"><strong>Restricted</strong></td>
-<td data-label="Where it lives">Repository, cloud</td>
+<td data-label="Custodian">DevOps</td>
+<td data-label="Level"><strong>Restricted</strong></td>
+<td data-label="Where it is">Code repository, AWS</td>
+<td data-label="The owner checks who has access"><strong>Every three months</strong></td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-10</td>
-<td data-label="Information asset">Platform configuration and secrets</td>
-<td data-label="What it is">Keys, credentials, infrastructure configuration</td>
+<td data-label="Information">Settings and secrets</td>
+<td data-label="What it is">Keys, passwords and system settings</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Custodian">IT Manager</td>
-<td data-label="Classification"><strong>Restricted</strong></td>
-<td data-label="Where it lives">Cloud, secrets store</td>
+<td data-label="Custodian">Infrastructure team</td>
+<td data-label="Level"><strong>Restricted</strong></td>
+<td data-label="Where it is">AWS, secrets store</td>
+<td data-label="The owner checks who has access"><strong>Every three months</strong></td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-11</td>
-<td data-label="Information asset">System and application logs</td>
-<td data-label="What it is">Authentication, access and transaction logs</td>
+<td data-label="Information">Logs</td>
+<td data-label="What it is">Who logged in, and what they did</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Custodian">IT Manager</td>
-<td data-label="Classification">Internal</td>
-<td data-label="Where it lives">Central log platform</td>
+<td data-label="Custodian">Infrastructure team</td>
+<td data-label="Level">Internal</td>
+<td data-label="Where it is">Central log system</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 <tr>
 <td data-label="#" class="code">IA-12</td>
-<td data-label="Information asset">ISMS records</td>
+<td data-label="Information">ISMS records</td>
 <td data-label="What it is">Policies, risk register, audit records, minutes</td>
 <td data-label="Owner">ISMS Lead Implementer</td>
-<td data-label="Custodian">ISMS Lead Implementer</td>
-<td data-label="Classification">Internal</td>
-<td data-label="Where it lives">Excel sheets and shared folder</td>
+<td data-label="Custodian">IT</td>
+<td data-label="Level">Internal</td>
+<td data-label="Where it is">Excel sheets and shared folder</td>
+<td data-label="The owner checks who has access">Every year</td>
 </tr>
 </tbody>
 </table>
-<p><strong>The owner decides. The custodian runs the system.</strong> They are different people. Owners of Restricted assets check the access every quarter.</p>
-<p><strong>Supporting assets</strong> — the systems, devices, facilities and people that hold or process the above — are registered separately and referenced by group, not individually.</p>
+<p>Our backup site in Bengaluru also holds a copy of our data.</p>
+<p><strong>The owner decides. The custodian runs the system.</strong> They should not be the same person.</p>
+<p><strong>The owner signs and dates every access check.</strong> If there is no record, the check did not happen.</p>
+<p>The laptops, servers and other things that hold this information are in a separate list, <a href="exhibit-11-supporting-asset-register.html">ISMS-016, Exhibit 11: Supporting asset register</a>.</p>
 </article>
 <nav class="pn"><a href="exhibit-8-compliance-obligations-register.html">← Exhibit 8: Compliance obligations register</a><a href="exhibit-10-classification-scheme.html">Exhibit 10: Classification scheme →</a></nav>
 </main>

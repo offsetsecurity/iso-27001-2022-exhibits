@@ -13,119 +13,189 @@
 <main>
 <h1>Exhibit 25: Incident procedure and register</h1>
 <p class="for">How an incident is reported, handled and recorded. <span class="tag">Covers A.5.24 to A.5.28, A.6.8</span></p>
-<div class="dl"><a href="downloads/Exhibit-25-Incident-procedure-and-register.docx" download>Download for Word</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-25-Incident-procedure-and-register.docx" download>Download blank Word file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-031 | Version 1.0</strong><br>
+Approved by: Steering Committee<br>
 Supports A.5.24 to A.5.28, A.6.8, Clause 10.1</p>
-<p><strong>Who reports what</strong></p>
+<p><strong>1. What is a security incident?</strong></p>
+<p>Somebody saw, took, changed or lost our information, and they were not allowed to. <strong>If you cannot be sure that it did not happen, it is an incident too.</strong></p>
+<p>For example: customer data sent to a personal email, a lost laptop, a strange login, or a customer who says that a stranger knows about the loan.</p>
+<p><strong>2. Who reports what</strong></p>
 <table>
 <thead>
 <tr>
-<th>Who notices</th>
+<th>Who notices it</th>
 <th>What they do</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Who notices"><strong>Customer-facing staff</strong></td>
-<td data-label="What they do">Report to the service desk <strong>as a security concern</strong>, using the same route they already use. <strong>No judgement about severity is required of them</strong></td>
+<td data-label="Who notices it"><strong>Customer Service, call centre and collections</strong></td>
+<td data-label="What they do">Tell the service desk <strong>the same day</strong>, and say "security". They do not have to decide how serious it is</td>
 </tr>
 <tr>
-<td data-label="Who notices">Service desk</td>
-<td data-label="What they do">Recognise, record, route. Briefed and tested on this</td>
+<td data-label="Who notices it">Every other employee</td>
+<td data-label="What they do">Tell the service desk, and say "security"</td>
 </tr>
 <tr>
-<td data-label="Who notices">IT or engineering</td>
-<td data-label="What they do">Report directly, same register</td>
+<td data-label="Who notices it">Service desk</td>
+<td data-label="What they do">Write it in the register, and call the ISMS Lead Implementer <strong>immediately</strong></td>
 </tr>
 <tr>
-<td data-label="Who notices">Customer or third party</td>
-<td data-label="What they do">Named contact, routed to the service desk</td>
+<td data-label="Who notices it">IT and developers</td>
+<td data-label="What they do">Tell the ISMS Lead Implementer directly. It goes in the same register</td>
+</tr>
+<tr>
+<td data-label="Who notices it">Suppliers</td>
+<td data-label="What they do">Tell DFS within 24 hours. This is in their contract</td>
 </tr>
 </tbody>
 </table>
-<p><strong>How serious it is, decided by a named role</strong></p>
-<table class="pairs">
-<tbody>
-<tr>
-<td data-label="">Levels</td>
-<td data-label="">Defined against customer harm, regulatory exposure and operational effect</td>
-</tr>
-<tr>
-<td data-label=""><strong>Who declares</strong></td>
-<td data-label=""><strong>Named role. Stated here</strong></td>
-</tr>
-<tr>
-<td data-label=""><strong>Who may change a declared severity</strong></td>
-<td data-label=""><strong>Named role, with the change and reason recorded</strong></td>
-</tr>
-<tr>
-<td data-label="">Response times</td>
-<td data-label="">Per level</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Reporting obligations</strong></p>
+<p><strong>Nobody gets into trouble for reporting something that turns out to be nothing.</strong></p>
+<p><strong>3. How serious is it?</strong></p>
+<p>Use the impact levels in <a href="exhibit-12-risk-methodology-and-impact-criteria.html">ISMS-018, Exhibit 12: Risk methodology and impact criteria</a>.</p>
 <table class="wide">
 <thead>
 <tr>
-<th>Obligation</th>
-<th>Window</th>
-<th>Starts from</th>
-<th>Owner</th>
+<th>Level</th>
+<th>Impact</th>
+<th>When we start</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Obligation">[Regulator]</td>
-<td data-label="Window">[Period]</td>
-<td data-label="Starts from"><strong>Define precisely what "aware" means, and who is deemed aware</strong></td>
-<td data-label="Owner">Named</td>
+<td data-label="Level"><strong>Serious</strong></td>
+<td data-label="Impact">4 or 5</td>
+<td data-label="When we start">Immediately, day or night. The CEO is told</td>
 </tr>
 <tr>
-<td data-label="Obligation">[Partner or customer]</td>
-<td data-label="Window">Contractual</td>
-<td data-label="Starts from">As defined in contract</td>
-<td data-label="Owner">Named</td>
+<td data-label="Level"><strong>Medium</strong></td>
+<td data-label="Impact">3</td>
+<td data-label="When we start">The same working day</td>
+</tr>
+<tr>
+<td data-label="Level"><strong>Small</strong></td>
+<td data-label="Impact">1 or 2</td>
+<td data-label="When we start">The next working day</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Register</strong></p>
 <table>
 <thead>
 <tr>
-<th>Field</th>
-<th>Note</th>
+<th>Decision</th>
+<th>Who</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Field">Detection time, and <strong>how it was detected</strong></td>
-<td data-label="Note">The second half tells you whether your controls work or you were lucky</td>
+<td data-label="Decision">Who decides the level</td>
+<td data-label="Who">The ISMS Lead Implementer. If she is away, the IT Manager</td>
 </tr>
 <tr>
-<td data-label="Field">Containment, eradication, recovery times</td>
-<td class="blank" data-label="Note"></td>
+<td data-label="Decision">Who can change it later</td>
+<td data-label="Who">Only the CISO. The reason is written in the register</td>
 </tr>
 <tr>
-<td data-label="Field">Regulatory notification, <strong>with the clock start and the time sent</strong></td>
-<td class="blank" data-label="Note"></td>
-</tr>
-<tr>
-<td data-label="Field"><strong>Root cause, and the extent question</strong></td>
-<td data-label="Note">Where else does this cause exist?</td>
-</tr>
-<tr>
-<td data-label="Field">Corrective actions, with owners and dates</td>
-<td class="blank" data-label="Note"></td>
-</tr>
-<tr>
-<td data-label="Field"><strong>What the organisation did badly</strong>, recorded plainly</td>
-<td class="blank" data-label="Note"></td>
+<td data-label="Decision">Who leads the work</td>
+<td data-label="Who">One named person for each incident</td>
 </tr>
 </tbody>
 </table>
+<p><strong>4. Who we must tell</strong></p>
+<table class="wide">
+<thead>
+<tr>
+<th>Who</th>
+<th>When</th>
+<th>Who tells them</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="code" data-label="Who">CERT-In</td>
+<td data-label="When"><strong>Within 6 hours</strong></td>
+<td data-label="Who tells them">Head of Regulatory Compliance</td>
+</tr>
+<tr>
+<td data-label="Who">The regulatory authority</td>
+<td data-label="When"><strong>Within 6 hours</strong></td>
+<td data-label="Who tells them">Head of Regulatory Compliance</td>
+</tr>
+<tr>
+<td data-label="Who">Data Protection Board, if personal data got out</td>
+<td data-label="When">Without delay</td>
+<td data-label="Who tells them">Head of Regulatory Compliance</td>
+</tr>
+<tr>
+<td data-label="Who">The customers whose data got out</td>
+<td data-label="When">Without delay</td>
+<td data-label="Who tells them">Head of Customer Service</td>
+</tr>
+<tr>
+<td data-label="Who">Partner bank, if its data is affected</td>
+<td data-label="When">Within the time in the contract</td>
+<td data-label="Who tells them">ISMS Lead Implementer</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The 6 hours start when anybody at DFS notices the incident, or is told about it.</strong> They do not start when the security team hears about it.</p>
+<p><strong>5. What we do</strong></p>
+<ol>
+<li><strong>Stop it.</strong> Close the account, or take the system off the network.</li>
+<li><strong>Keep the proof.</strong> Save the logs before you clean anything.</li>
+<li><strong>Fix it,</strong> and bring the service back.</li>
+<li><strong>Find the cause,</strong> and ask where else the same thing could happen.</li>
+<li><strong>Change something,</strong> so it does not happen again. Check if the risk is in the risk register.</li>
+</ol>
+<p><strong>6. The incident register: one example</strong></p>
+<table class="pairs">
+<tbody>
+<tr>
+<td data-label="">What happened</td>
+<td data-label="">Four people who had left DFS could still log in</td>
+</tr>
+<tr>
+<td data-label="">When we found it</td>
+<td data-label="">May</td>
+</tr>
+<tr>
+<td data-label="">How we found it</td>
+<td data-label="">The ISMS Lead Implementer compared the list of accounts with HR's list. <strong>Nobody had reported it</strong></td>
+</tr>
+<tr>
+<td data-label="">Level</td>
+<td data-label="">Small. We found no sign that anybody had used the accounts, but our logs go back only 30 days</td>
+</tr>
+<tr>
+<td data-label="">How we stopped it</td>
+<td data-label="">All four accounts were closed the same day</td>
+</tr>
+<tr>
+<td data-label="">Who we told</td>
+<td data-label="">Nobody outside DFS. The Head of Regulatory Compliance checked this, and wrote down the reason</td>
+</tr>
+<tr>
+<td data-label="">The cause</td>
+<td data-label="">HR had no fixed step to tell IT when somebody leaves</td>
+</tr>
+<tr>
+<td data-label="">Where else could it happen?</td>
+<td data-label="">The loan system. The vendor manages those accounts, so we asked for the full list</td>
+</tr>
+<tr>
+<td data-label="">What we changed</td>
+<td data-label="">The process for joining, moving and leaving, <a href="exhibit-19-joiner-mover-leaver-process.html">ISMS-025, Exhibit 19: Joiner, mover, leaver process</a>. Owners: Head of HR and IT Manager</td>
+</tr>
+<tr>
+<td data-label=""><strong>What we did badly</strong></td>
+<td data-label="">Two of the accounts had been open since last year, and nobody had checked</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Write down every incident, even the small ones.</strong> Next year, this register will help you choose the likelihood of your risks.</p>
 </article>
 <nav class="pn"><a href="exhibit-24-supplier-register.html">← Exhibit 24: Supplier register</a><a href="exhibit-26-physical-and-environmental-control-set.html">Exhibit 26: Physical and environmental control set →</a></nav>
 </main>

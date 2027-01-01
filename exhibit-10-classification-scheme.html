@@ -13,43 +13,46 @@
 <main>
 <h1>Exhibit 10: Classification scheme</h1>
 <p class="for">How sensitive each kind of information is, and how to handle it. <span class="tag">Covers A.5.12 and A.5.13</span></p>
-<div class="dl"><a href="downloads/Exhibit-10-Classification-scheme.docx" download>Download for Word</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-10-Classification-scheme.docx" download>Download blank Word file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-015 | Version 1.0</strong><br>
-Approved: Steering Committee</p>
+Approved by: Steering Committee</p>
+<p><strong>Ask one question: what happens if this gets out?</strong></p>
 <table class="wide">
 <thead>
 <tr>
 <th>Level</th>
-<th>Plain test</th>
+<th>If it gets out</th>
 <th>Examples</th>
-<th>Handling</th>
+<th>How to handle it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="Level"><strong>Internal</strong></td>
-<td data-label="Plain test">Harmless outside the organisation, but not published</td>
-<td data-label="Examples">Org charts, internal procedures, minutes</td>
-<td data-label="Handling">Do not post publicly. No other restriction</td>
+<td data-label="If it gets out">No real harm, but it is not for the public</td>
+<td data-label="Examples">Organisation charts, procedures, meeting minutes, logs</td>
+<td data-label="How to handle it">Do not post it in public</td>
 </tr>
 <tr>
 <td data-label="Level"><strong>Confidential</strong></td>
-<td data-label="Plain test">Damages a customer or the organisation if disclosed</td>
-<td data-label="Examples">Customer records, applications, credit assessments, repayment history</td>
-<td data-label="Handling">Access on business need. Not to personal email or personal devices. Encrypted in transit</td>
+<td data-label="If it gets out">It hurts a customer or DFS</td>
+<td data-label="Examples">Customer contact records, loan applications, credit reports, repayment records</td>
+<td data-label="How to handle it">Only for people who need it for their work. Never send it to personal email or personal devices. Encrypt it when you send it</td>
 </tr>
 <tr>
 <td data-label="Level"><strong>Restricted</strong></td>
-<td data-label="Plain test">Serious harm, regulatory breach, or direct financial loss if disclosed</td>
-<td data-label="Examples">Bank and mandate details, secrets and keys, source code</td>
-<td data-label="Handling">Access by named individual only, approved by the owner and <strong>reviewed quarterly</strong>. Encrypted at rest and in transit. Access logged</td>
+<td data-label="If it gets out">Serious harm, a broken law, or money lost directly</td>
+<td data-label="Examples">Bank details, passwords and keys, source code</td>
+<td data-label="How to handle it">Only for people the owner has approved by name. <strong>The owner checks the list every three months, and signs it.</strong> Always encrypted, and every access is logged</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Ask what happens if this gets out.</strong> Every level here must be used in the asset inventory.</p>
-<p><strong>Test it before approval.</strong> Give six real documents to people who did not write it, and see if they agree.</p>
+<p><strong>If two people do not agree, the owner decides.</strong></p>
+<p><strong>How to mark it:</strong> write the level at the top of the document, and in the name of the folder.</p>
+<p><strong>How we tested it:</strong> four people in Loan Operations chose a level for six real documents. All four chose the right level for all six.</p>
+<p><strong>Use every level, or remove it.</strong> Each level here is used in the asset inventory, <a href="exhibit-9-information-asset-inventory.html">ISMS-014, Exhibit 9: Information asset inventory</a>.</p>
 </article>
 <nav class="pn"><a href="exhibit-9-information-asset-inventory.html">← Exhibit 9: Information asset inventory</a><a href="exhibit-11-supporting-asset-register.html">Exhibit 11: Supporting asset register →</a></nav>
 </main>

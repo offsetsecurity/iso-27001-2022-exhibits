@@ -13,8 +13,8 @@
 <main>
 <h1>Exhibit 11: Supporting asset register</h1>
 <p class="for">The systems, devices and places that hold the information. <span class="tag">Covers A.5.9</span></p>
-<div class="dl"><a href="downloads/Exhibit-11-Supporting-asset-register.docx" download>Download for Word</a><a href="downloads/Exhibit-11-Supporting-asset-register.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-11-Supporting-asset-register.docx" download>Download blank Word file</a><a href="downloads/Exhibit-11-Supporting-asset-register.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-016 | Version 1.0</strong><br>
 Owner: IT Manager</p>
@@ -22,79 +22,106 @@ Owner: IT Manager</p>
 <thead>
 <tr>
 <th>Group</th>
-<th>Count</th>
+<th>How many</th>
 <th>Owner</th>
-<th>Source of truth</th>
-<th>Updated by</th>
+<th>Where the real list is</th>
+<th>What keeps it up to date</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Group">End user devices, in scope</td>
-<td data-label="Count">[N]</td>
+<td data-label="Group">Laptops, in scope</td>
+<td data-label="How many">238</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Source of truth">Service desk asset module</td>
-<td data-label="Updated by">Issue and return process</td>
+<td data-label="Where the real list is">Service desk tool</td>
+<td data-label="What keeps it up to date">Giving out a laptop, or taking it back</td>
 </tr>
 <tr>
-<td data-label="Group">Servers, physical</td>
-<td data-label="Count">[N]</td>
+<td data-label="Group">Servers</td>
+<td data-label="How many">14</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Source of truth">Infrastructure register</td>
-<td data-label="Updated by">Change management</td>
+<td data-label="Where the real list is">The infrastructure team's list</td>
+<td data-label="What keeps it up to date">The change process</td>
 </tr>
 <tr>
 <td data-label="Group">Virtual machines</td>
-<td data-label="Count">[N]</td>
+<td data-label="How many">47</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Source of truth">Hypervisor export, monthly reconcile</td>
-<td data-label="Updated by">Change management</td>
+<td data-label="Where the real list is">The virtual machine console</td>
+<td data-label="What keeps it up to date">The change process</td>
 </tr>
 <tr>
-<td data-label="Group">Cloud infrastructure</td>
-<td data-label="Count">—</td>
+<td data-label="Group">Cloud systems: the AWS account that runs the app</td>
+<td data-label="How many">Changes often</td>
 <td data-label="Owner">IT Manager</td>
-<td data-label="Source of truth">Cloud account inventory</td>
-<td data-label="Updated by">Infrastructure as code</td>
+<td data-label="Where the real list is">AWS account</td>
+<td data-label="What keeps it up to date">The code that builds them</td>
 </tr>
 <tr>
-<td data-label="Group">Development and test systems: code repository, build and release tools, test environment (sandbox)</td>
-<td data-label="Count">—</td>
+<td data-label="Group">Development and test systems: code repository, build and release tools, test environment</td>
+<td data-label="How many">Changes often</td>
 <td data-label="Owner">Head of Digital Lending</td>
-<td data-label="Source of truth">This register</td>
-<td data-label="Updated by">DevOps</td>
+<td data-label="Where the real list is">This register</td>
+<td data-label="What keeps it up to date">DevOps</td>
 </tr>
 <tr>
-<td data-label="Group">Business applications, in scope</td>
-<td data-label="Count">[N]</td>
-<td data-label="Owner">Named per application</td>
-<td data-label="Source of truth">This register</td>
-<td data-label="Updated by">Steering Committee on change</td>
+<td data-label="Group">Microsoft 365: email, SharePoint, OneDrive</td>
+<td data-label="How many">1</td>
+<td data-label="Owner">IT Manager</td>
+<td data-label="Where the real list is">This register</td>
+<td data-label="What keeps it up to date">The change process</td>
 </tr>
 <tr>
-<td data-label="Group">Third-party services holding in-scope data</td>
-<td data-label="Count">[N]</td>
+<td data-label="Group">Other business applications, in scope</td>
+<td data-label="How many">5</td>
+<td data-label="Owner">One named owner for each</td>
+<td data-label="Where the real list is">This register</td>
+<td data-label="What keeps it up to date">The Steering Committee, when one changes</td>
+</tr>
+<tr>
+<td data-label="Group">Vendors that hold our data</td>
+<td data-label="How many">8</td>
 <td data-label="Owner">ISMS Lead Implementer</td>
-<td data-label="Source of truth">Supplier register</td>
-<td data-label="Updated by">Procurement</td>
+<td data-label="Where the real list is">Supplier register, <a href="exhibit-24-supplier-register.html">ISMS-030, Exhibit 24: Supplier register</a></td>
+<td data-label="What keeps it up to date">Procurement</td>
 </tr>
 <tr>
-<td data-label="Group"><strong>Recording and monitoring devices</strong></td>
-<td data-label="Count">[N]</td>
-<td data-label="Owner">Facilities with IT</td>
-<td data-label="Source of truth">Infrastructure register</td>
-<td data-label="Updated by">Change management</td>
+<td data-label="Group"><strong>Cameras, and the recorder that keeps the video</strong></td>
+<td data-label="How many">14 cameras, 1 recorder</td>
+<td data-label="Owner">Head of Administration, with IT for the updates and passwords</td>
+<td data-label="Where the real list is">The infrastructure team's list</td>
+<td data-label="What keeps it up to date">The change process</td>
 </tr>
 <tr>
-<td data-label="Group">Facilities, in-scope zones</td>
-<td data-label="Count">[N]</td>
+<td data-label="Group">Secure areas in the office</td>
+<td data-label="How many">3</td>
 <td data-label="Owner">Head of Administration</td>
-<td data-label="Source of truth">This register</td>
-<td data-label="Updated by">On any office change</td>
+<td data-label="Where the real list is">This register</td>
+<td data-label="What keeps it up to date">Any change in the office</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Each row says what event updates it.</strong> Where a count is kept by hand, say so, and say how often it is checked.</p>
+<p><strong>Once a month,</strong> IT compares these two numbers. They must be the same:</p>
+<table>
+<thead>
+<tr>
+<th>What we compare</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What we compare">Laptops given out, from the service desk tool</td>
+<td data-label="Number">238</td>
+</tr>
+<tr>
+<td data-label="What we compare">Laptops protected, from the security console</td>
+<td data-label="Number">238</td>
+</tr>
+</tbody>
+</table>
+<p>If they are not the same, IT finds the missing laptops and fixes them the same week.</p>
+<p><strong>Do not forget the small machines.</strong> A camera recorder is a computer too. It needs updates, and a new password on the first day.</p>
 </article>
 <nav class="pn"><a href="exhibit-10-classification-scheme.html">← Exhibit 10: Classification scheme</a><a href="exhibit-12-risk-methodology-and-impact-criteria.html">Exhibit 12: Risk methodology and impact criteria →</a></nav>
 </main>
