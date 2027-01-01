@@ -21,8 +21,8 @@ Or choose one below. Do not open the `.html` files in this list of files, becaus
 
 | Exhibit | What it covers | Blank file |
 |---|---|---|
-| [Exhibit 3: Information security policy](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-3-information-security-policy.html) | Clause 5.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-03-Information-security-policy.docx) |
-| [Exhibit 4: Information security objectives](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-4-information-security-objectives.html) | Clause 6.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-04-Information-security-objectives.docx), [Excel](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-04-Information-security-objectives.xlsx) |
+| [Exhibit 3: Information security policy](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-3-information-security-policy.html) (filled-in example) | Clause 5.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-03-Information-security-policy.docx) |
+| [Exhibit 4: Information security objectives](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-4-information-security-objectives.html) (filled-in example) | Clause 6.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-04-Information-security-objectives.docx), [Excel](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-04-Information-security-objectives.xlsx) |
 
 ## Assets
 
@@ -88,7 +88,7 @@ Or choose one below. Do not open the `.html` files in this list of files, becaus
 
 | Exhibit | What it covers | Blank file |
 |---|---|---|
-| [Exhibit 33: Internal audit programme](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-33-internal-audit-programme.html) | Clause 9.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-33-Internal-audit-programme.docx), [Excel](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-33-Internal-audit-programme.xlsx) |
+| [Exhibit 33: Internal audit programme](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-33-internal-audit-programme.html) (filled-in example) | Clause 9.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-33-Internal-audit-programme.docx), [Excel](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-33-Internal-audit-programme.xlsx) |
 | [Exhibit 34: Internal audit report](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-34-internal-audit-report.html) | Clause 9.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-34-Internal-audit-report.docx) |
 | [Exhibit 41: Independent review of an internal audit](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-41-independent-review-of-an-internal-audit.html) | Clauses 7.2 and 9.2 | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-41-Independent-review-of-an-internal-audit.docx) |
 | [Exhibit 35: Audit preparation](https://offsetsecurity.github.io/iso-27001-2022-exhibits/exhibit-35-audit-preparation.html) | Preparing for the audit | [Word](https://offsetsecurity.github.io/iso-27001-2022-exhibits/downloads/Exhibit-35-Audit-preparation.docx) |
