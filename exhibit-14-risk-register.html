@@ -13,52 +13,193 @@
 <main>
 <h1>Exhibit 14: Risk register</h1>
 <p class="for">Every risk, with its score, its owner and the reason. <span class="tag">Covers Clauses 6.1.2 and 8.2</span></p>
-<div class="dl"><a href="downloads/Exhibit-14-Risk-register.docx" download>Download for Word</a><a href="downloads/Exhibit-14-Risk-register.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-14-Risk-register.docx" download>Download blank Word file</a><a href="downloads/Exhibit-14-Risk-register.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-020 | Version 1.0</strong><br>
-<strong>Mandatory documented information — Clause 6.1.2</strong></p>
+Kept by: Head of Regulatory Compliance, with the ISMS Lead Implementer for the risks tagged <code>INFOSEC</code><br>
+<strong>Mandatory documented information — Clauses 6.1.2 and 8.2</strong></p>
+<p><strong>One register for the whole company.</strong> Every risk is scored with the same scale, <a href="exhibit-12-risk-methodology-and-impact-criteria.html">ISMS-018, Exhibit 12: Risk methodology and impact criteria</a>, so the Board can compare them. The tag says what kind of risk it is.</p>
+<p>DFS has 31 information security risks. This example shows ten of them, and two of the company's other risks.</p>
 <table class="wide">
 <thead>
 <tr>
-<th>Ref</th>
-<th>Risk</th>
-<th>Asset</th>
+<th>#</th>
+<th>Tag</th>
+<th>The risk: cause, what happens, harm</th>
+<th>What it affects</th>
 <th>Owner</th>
-<th>L</th>
-<th>I</th>
-<th><strong>Inherent</strong></th>
-<th>Existing controls</th>
-<th>L</th>
-<th>I</th>
-<th><strong>Residual</strong></th>
-<th>Band</th>
-<th>Treatment</th>
-<th>Rationale</th>
+<th>Inherent</th>
+<th>What protects it today</th>
+<th>Residual</th>
+<th>Level</th>
+<th>What we do</th>
+<th><strong>Why this score</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Ref" class="code">RSK-nn</td>
-<td data-label="Risk"><em>Threat exploits vulnerability, causing consequence to asset</em></td>
-<td data-label="Asset" class="code">IA-nn</td>
-<td data-label="Owner">Named person</td>
-<td data-label="L" class="blank"></td>
-<td data-label="I" class="blank"></td>
-<td data-label="Inherent" class="blank"></td>
-<td data-label="Existing controls">What is in place today</td>
-<td data-label="L" class="blank"></td>
-<td data-label="I" class="blank"></td>
-<td data-label="Residual" class="blank"></td>
-<td data-label="Band" class="blank"></td>
-<td data-label="Treatment">Modify / Share / Avoid / Accept</td>
-<td data-label="Rationale"><strong>Why this score</strong></td>
+<td data-label="#" class="code">RSK-03</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">Each system keeps its own logs, and only for 30 days. So somebody can break in and we may never know, and we cannot report it in time</td>
+<td data-label="What it affects" class="code">IA-11</td>
+<td data-label="Owner">IT Manager</td>
+<td data-label="Inherent">5 × 4 = 20</td>
+<td data-label="What protects it today">Nothing that lowers the risk</td>
+<td data-label="Residual"><strong>5 × 4 = 20</strong></td>
+<td data-label="Level">Critical</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">It is happening now. CERT-In asks for 180 days, and we keep 30, so a penalty is likely</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-19</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">Anybody can start using a new online tool without a check. So customer data can leave DFS, and India, and nobody knows</td>
+<td data-label="What it affects">IA-01, IA-02</td>
+<td data-label="Owner">Head of Digital Lending</td>
+<td data-label="Inherent">5 × 4 = 20</td>
+<td data-label="What protects it today">Nothing</td>
+<td data-label="Residual"><strong>5 × 4 = 20</strong></td>
+<td data-label="Level">Critical</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">It has already happened once, with 11,000 customer records</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-16</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">Four people share one administrator password. So if somebody misuses it, we cannot tell who did it</td>
+<td data-label="What it affects" class="code">IA-10</td>
+<td data-label="Owner">IT Manager</td>
+<td data-label="Inherent">4 × 4 = 16</td>
+<td data-label="What protects it today">Only four people know it</td>
+<td data-label="Residual"><strong>4 × 4 = 16</strong></td>
+<td data-label="Level">Critical</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">One of the four has left, and the password is still the same. This account opens every server</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-24</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">The agreements with the 60 selling agents (DSAs) say nothing about security. So customers' identity documents can get out, and the agents do not even have to tell us</td>
+<td data-label="What it affects" class="code">IA-01</td>
+<td data-label="Owner">Head of Loan Operations</td>
+<td data-label="Inherent">4 × 4 = 16</td>
+<td data-label="What protects it today">The agreements, but they do not mention security</td>
+<td data-label="Residual"><strong>4 × 4 = 16</strong></td>
+<td data-label="Level">Critical</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">Sixty small companies handle these documents every day, and we have no rules for them</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-11</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">The contract with the loan system (LMS) vendor says nothing about security. So if our loan records get out, the vendor does not have to tell us</td>
+<td data-label="What it affects">IA-05, IA-07</td>
+<td data-label="Owner">Head of Loan Operations</td>
+<td data-label="Inherent">3 × 5 = 15</td>
+<td data-label="What protects it today">The vendor says it has an ISO 27001 certificate. Nobody has checked it</td>
+<td data-label="Residual"><strong>3 × 5 = 15</strong></td>
+<td data-label="Level">Critical</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">The vendor holds the records of all our customers. A certificate that nobody has checked does not lower the score</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-07</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">HR does not always tell IT when somebody leaves. So a person who has left can still log in and see customer records</td>
+<td data-label="What it affects" class="code">IA-02</td>
+<td data-label="Owner">Head of Customer Service</td>
+<td data-label="Inherent">4 × 4 = 16</td>
+<td data-label="What protects it today">The manager usually sends an email to IT</td>
+<td data-label="Residual"><strong>3 × 4 = 12</strong></td>
+<td data-label="Level">High</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">We found four open accounts. The email helps, but people forget</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-14</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">The backup site has never been tested. So if we lose the server room in Pune, we do not know how long we would be closed</td>
+<td data-label="What it affects">IA-07, IA-10</td>
+<td data-label="Owner">CTO</td>
+<td data-label="Inherent">3 × 5 = 15</td>
+<td data-label="What protects it today">Data is copied to the backup site every night</td>
+<td data-label="Residual"><strong>3 × 4 = 12</strong></td>
+<td data-label="Level">High</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">The copy means we would not lose the data. But we do not know how many days it takes to start again</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-22</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">Nobody has ever had security training. So staff can open a fake email, or send customer data the wrong way</td>
+<td data-label="What it affects">All</td>
+<td data-label="Owner">Head of HR</td>
+<td data-label="Inherent">4 × 3 = 12</td>
+<td data-label="What protects it today">Nothing</td>
+<td data-label="Residual"><strong>4 × 3 = 12</strong></td>
+<td data-label="Level">High</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">Fake emails arrive all the time. One mistake usually affects a few customers</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-29</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">27 laptops have no protection. So an attacker can get into one of them and copy the customer data on it</td>
+<td data-label="What it affects" class="code">IA-02</td>
+<td data-label="Owner">IT Manager</td>
+<td data-label="Inherent">3 × 3 = 9</td>
+<td data-label="What protects it today">The other 211 laptops are protected</td>
+<td data-label="Residual"><strong>3 × 3 = 9</strong></td>
+<td data-label="Level">Medium</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">One laptop has the data of a few customers. The protection on the other laptops does not help these 27</td>
+</tr>
+<tr>
+<td data-label="#" class="code">RSK-27</td>
+<td data-label="Tag">INFOSEC</td>
+<td data-label="The risk: cause, what happens, harm">The test system has real customer data in it, and nobody watches it. So an attacker can break in and copy the data</td>
+<td data-label="What it affects">IA-01, IA-02</td>
+<td data-label="Owner">Head of Digital Lending</td>
+<td data-label="Inherent">3 × 4 = 12</td>
+<td data-label="What protects it today">Nobody can reach it from outside the office</td>
+<td data-label="Residual"><strong>2 × 4 = 8</strong></td>
+<td data-label="Level">Medium</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">It holds the data of many customers. But the attacker has to be inside the office network first</td>
+</tr>
+<tr>
+<td data-label="#" class="code">CR-01</td>
+<td data-label="Tag">CREDIT</td>
+<td data-label="The risk: cause, what happens, harm">Many customers lose their jobs at the same time. So they stop paying back their loans, and DFS loses money</td>
+<td data-label="What it affects">Loans</td>
+<td data-label="Owner">Head of Credit</td>
+<td data-label="Inherent">4 × 5 = 20</td>
+<td data-label="What protects it today">Credit checks, and a limit on each loan</td>
+<td data-label="Residual"><strong>3 × 4 = 12</strong></td>
+<td data-label="Level">High</td>
+<td data-label="What we do">Reduce</td>
+<td data-label="Why this score">The loss could be more than ₹5 crore <em>($600,000)</em> with no checks. The checks keep out the loans with the highest risk</td>
+</tr>
+<tr>
+<td data-label="#" class="code">FN-01</td>
+<td data-label="Tag">FINANCE</td>
+<td data-label="The risk: cause, what happens, harm">Interest rates go up. So the money DFS borrows costs more, and it earns less on each loan</td>
+<td data-label="What it affects">Income</td>
+<td data-label="Owner">Head of Finance</td>
+<td data-label="Inherent">4 × 4 = 16</td>
+<td data-label="What protects it today">DFS borrows from more than one bank, and some of the rates are fixed</td>
+<td data-label="Residual"><strong>3 × 3 = 9</strong></td>
+<td data-label="Level">Medium</td>
+<td data-label="What we do">Share</td>
+<td data-label="Why this score">Rates change often. The fixed rates make the loss smaller</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Write the consequence.</strong> <em>"Weak passwords"</em> is not a risk. <em>"Credential reuse allows an attacker to access customer records, exposing identity data"</em> is.</p>
-<p><strong>Record the score before and after the existing controls, and the reason for it.</strong> Every risk has an asset and a named owner.</p>
-<p><strong>Reviewed every quarter, together with the Statement of Applicability.</strong></p>
+<p><strong>Write the harm.</strong> <em>"Weak passwords"</em> is not a risk. <em>"An attacker uses a stolen password, and copies the customer records"</em> is.</p>
+<p><strong>Write the reason for every score,</strong> also when everybody agrees. Next year, nobody will remember why it was a 4.</p>
+<p><strong>Every risk has one owner,</strong> a person and not a department.</p>
+<p><strong>Checked every three months,</strong> and when something important changes.</p>
 </article>
 <nav class="pn"><a href="exhibit-13-risk-acceptance-authority.html">← Exhibit 13: Risk acceptance authority</a><a href="exhibit-15-risk-treatment-plan.html">Exhibit 15: Risk treatment plan →</a></nav>
 </main>
