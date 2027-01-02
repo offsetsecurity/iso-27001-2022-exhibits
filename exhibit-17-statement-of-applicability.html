@@ -13,76 +13,164 @@
 <main>
 <h1>Exhibit 17: Statement of Applicability</h1>
 <p class="for">Which controls apply to you, and why. <span class="tag">Covers Clause 6.1.3</span></p>
-<div class="dl"><a href="downloads/Exhibit-17-Statement-of-Applicability.docx" download>Download for Word</a><a href="downloads/Exhibit-17-Statement-of-Applicability.xlsx" download>Download for Excel</a></div>
-<div class="how"><p>Fill in the text in [brackets]. Some rows are examples from a lending company, so replace them with your own. The advice is for you: delete it before you approve the document.</p></div>
+<div class="dl"><a href="downloads/Exhibit-17-Statement-of-Applicability.docx" download>Download blank Word file</a><a href="downloads/Exhibit-17-Statement-of-Applicability.xlsx" download>Download blank Excel file</a></div>
+<div class="how"><p>This is a finished example from the book. Dream Financial Services (DFS) is a lender in India. To write your own, download the blank file.</p></div>
 <article class="doc">
 <p><strong>Document ref: ISMS-023 | Version 1.0</strong><br>
-<strong>Mandatory documented information — Clause 6.1.3</strong><br>
-All 93 controls. Extract shown.</p>
-<p><em>Control titles are as published in Annex A of ISO/IEC 27001:2022 and are not reproduced here.</em></p>
+Kept by: ISMS Lead Implementer. Approved by: Steering Committee<br>
+<strong>Mandatory documented information — Clause 6.1.3</strong></p>
+<p>The full document has all 93 controls: 92 apply to DFS, and one does not. This example shows thirteen of them.</p>
+<p><em>The second column is our own short description. The official names are in your copy of the standard.</em></p>
 <table class="wide">
 <thead>
 <tr>
 <th>Control</th>
-<th>Applicable</th>
-<th>Justification</th>
-<th>Implemented</th>
-<th>Evidence</th>
+<th>What it is about</th>
+<th>Applies?</th>
+<th><strong>Why</strong></th>
+<th>Done?</th>
+<th>Proof, or the date in the plan</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td data-label="Control" class="code">A.5.7</td>
+<td data-label="What it is about">Information about new threats</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">We get warnings from our software vendors and from CERT-In, and the IT Manager reads them</td>
+<td data-label="Done?">Partly</td>
+<td data-label="Proof, or the date in the plan">We do not keep a record yet. <a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 31 August</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.5.9</td>
+<td data-label="What it is about">A list of what we own</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">All 31 risks were found from this list</td>
+<td data-label="Done?">Yes</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-9-information-asset-inventory.html">ISMS-014, Exhibit 9: Information asset inventory</a>, and the monthly check</td>
+</tr>
+<tr>
 <td data-label="Control" class="code">A.5.18</td>
-<td data-label="Applicable">Yes</td>
-<td data-label="Justification"><strong>RSK-07</strong> — leavers retaining access. Also a partner contractual requirement</td>
-<td data-label="Implemented">Partial</td>
-<td data-label="Evidence">Access review records. Exit process live from 15 July</td>
+<td data-label="What it is about">Giving and removing access</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-07. People who have left can still log in. Our partner bank also asks for it</td>
+<td data-label="Done?">Partly</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 15 July</td>
 </tr>
 <tr>
 <td data-label="Control" class="code">A.5.19</td>
-<td data-label="Applicable">Yes</td>
-<td data-label="Justification"><strong>RSK-11, RSK-24</strong> — vendor and agent agreements contain no security obligations</td>
-<td data-label="Implemented">No</td>
-<td data-label="Evidence"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>. Target: renewal date 12 February</td>
+<td data-label="What it is about">Security rules for suppliers</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-11 and RSK-24. The contracts say nothing about security</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 30 June and 12 February</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.5.23</td>
+<td data-label="What it is about">Cloud tools</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-19. Anybody can start using a new tool</td>
+<td data-label="Done?">Partly</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 30 June</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.6.3</td>
+<td data-label="What it is about">Training the staff</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-22. Nobody has ever had security training</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 30 September</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.7.2</td>
+<td data-label="What it is about">Who can enter the building</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">DFS has a server room that only a few people may enter</td>
+<td data-label="Done?">Yes</td>
+<td data-label="Proof, or the date in the plan">Door card records, visitor book</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.7.10</td>
+<td data-label="What it is about">USB drives and other storage</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">Engineers use external drives, and the backups are on disks</td>
+<td data-label="Done?">Partly</td>
+<td data-label="Proof, or the date in the plan">There is a rule, but nothing blocks the drives yet. <a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 30 September</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.7.14</td>
+<td data-label="What it is about">Throwing away old equipment</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-26. Old laptops are replaced, and nobody writes down what happens to the drives</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 30 September</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.8.2</td>
+<td data-label="What it is about">Administrator accounts</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-16. Four people share one password</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 31 July</td>
 </tr>
 <tr>
 <td data-label="Control" class="code">A.8.11</td>
-<td data-label="Applicable">Yes</td>
-<td data-label="Justification"><strong>RSK-27</strong> — live customer data in the test environment</td>
-<td data-label="Implemented">No</td>
-<td data-label="Evidence"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>. Target: budget decision 30 June</td>
+<td data-label="What it is about">Data masking</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-27. The test system has real customer data in it</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, decision by 30 June</td>
 </tr>
 <tr>
 <td data-label="Control" class="code">A.8.15</td>
-<td data-label="Applicable">Yes</td>
-<td data-label="Justification"><strong>RSK-03</strong> — no central logging. Retention obligation exceeds current capability</td>
-<td data-label="Implemented">No</td>
-<td data-label="Evidence"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>. Target: 31 August</td>
+<td data-label="What it is about">Logs</td>
+<td data-label="Applies?">Yes</td>
+<td data-label="Why">RSK-03. CERT-In also asks for 180 days, and we keep 30</td>
+<td data-label="Done?">No</td>
+<td data-label="Proof, or the date in the plan"><a href="exhibit-15-risk-treatment-plan.html">ISMS-021, Exhibit 15: Risk treatment plan</a>, 31 August</td>
+</tr>
+<tr>
+<td data-label="Control" class="code">A.8.34</td>
+<td data-label="What it is about">Audit tests on live systems</td>
+<td data-label="Applies?"><strong>No</strong></td>
+<td data-label="Why">Nobody runs audit tests on our live systems</td>
+<td data-label="Done?">—</td>
+<td data-label="Proof, or the date in the plan">—</td>
 </tr>
 </tbody>
 </table>
-<p><strong>The justification says why the control applies to you</strong>: a risk, a law or a contract. <em>"RSK-07 — leavers retained access to the loan system"</em> is a justification. <em>"Access control is important"</em> is not.</p>
-<p><strong>To exclude a control, ask two questions</strong></p>
-<table class="pairs">
+<p><strong>The "Why" has to point at something:</strong> a risk, a law, a contract, or something you really have. <em>"Access control is important"</em> is not a reason.</p>
+<p><strong>Before you leave a control out, ask one question: does this thing exist or happen in our company?</strong></p>
+<table>
+<thead>
+<tr>
+<th>The answer</th>
+<th>What to write</th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td data-label=""><strong>1. Does the activity occur here at all?</strong></td>
-<td data-label="">If it occurs, the control applies. <strong>How well you do it is implementation, not applicability</strong></td>
+<td data-label="The answer">No, not at all</td>
+<td data-label="What to write">Does not apply</td>
 </tr>
 <tr>
-<td data-label=""><strong>2. Would the control still be needed if we did it differently?</strong></td>
-<td data-label="">If yes, the control applies</td>
+<td data-label="The answer">Yes, but we have not done the control yet</td>
+<td data-label="What to write">Applies, not done. Put it in the risk treatment plan</td>
+</tr>
+<tr>
+<td data-label="The answer">Yes, but we are small, or it is difficult</td>
+<td data-label="What to write">Applies. Do it in a simple way</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Six checks, before issue and at every review</strong></p>
+<p><strong>Six checks before you approve it, and every time you change it</strong></p>
 <ol>
-<li>Every control marked not applicable passes both questions</li>
-<li><strong>No control marked not applicable appears in the risk treatment plan</strong></li>
-<li>Every "implemented" has evidence dated within the last review cycle</li>
-<li>Every "partial" or "no" has a treatment action with a date</li>
-<li>Every risk in the register maps to at least one applicable control</li>
-<li>Control references match the version of the standard in use</li>
+<li>No control that you left out is in the risk treatment plan</li>
+<li>Every control in the risk treatment plan is marked "applies"</li>
+<li>Every risk has at least one control</li>
+<li>Every "yes" has proof</li>
+<li>Every "partly" or "no" has a date in the risk treatment plan</li>
+<li>The control numbers are from the 2022 version of the standard</li>
 </ol>
 </article>
 <nav class="pn"><a href="exhibit-16-risk-acceptance-record.html">← Exhibit 16: Risk acceptance record</a><a href="exhibit-18-access-control-policy.html">Exhibit 18: Access control policy →</a></nav>
